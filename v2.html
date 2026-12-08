@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Roman Polyansky - Game Design &amp; Product Atelier</title>
+  <meta name="description" content="Lead Game Designer & Senior Product Manager. F2P economies, core gameplay loops, vertical slices, and shipped mobile titles.">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="v2.css">
+</head>
+<body>
+  <div class="ink-wash" aria-hidden="true"></div>
+
+  <header class="topbar">
+    <div class="wrap topbar-inner">
+      <a href="#top" class="mark">
+        <span class="seal-stamp">RP</span>
+        <span class="mark-text">Roman Polyansky</span>
+      </a>
+
+      <nav class="nav">
+        <a href="#work" data-i18n="nav.work">Selected Games</a>
+        <a href="#chronicle" data-i18n="nav.chronicle">Chronicle</a>
+        <a href="#craft" data-i18n="nav.craft">Craft</a>
+        <a href="#contact" data-i18n="nav.contact">Contact</a>
+      </nav>
+
+      <div class="topbar-right">
+        <div class="lang-toggle">
+          <button type="button" class="lang-btn is-active" data-lang="en">EN</button>
+          <button type="button" class="lang-btn" data-lang="ru">RU</button>
+        </div>
+        <a href="https://t.me/P01000" target="_blank" rel="noopener noreferrer" class="btn-lacquer" data-i18n="nav.cta">Start a Conversation</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="wrap hero-layout">
+        <div class="hero-editorial">
+          <p class="eyebrow" data-i18n="hero.eyebrow">Tashkent, UZ - Senior Game Designer &amp; Product Lead - 6+ Years</p>
+          <h1 class="display-title">
+            <span data-i18n="hero.title1">Crafting Systems</span>
+            <em data-i18n="hero.title2">Players Return To.</em>
+          </h1>
+          <p class="hero-lead" data-i18n="hero.lead">
+            I architect F2P economies, tactile combat loops, and progression systems - taking raw concepts from prototype to vertical slice and live Google Play releases.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#work" class="btn-lacquer btn-lg" data-i18n="hero.explore">Explore Shipped Games</a>
+            <button type="button" class="btn-outline btn-lg" data-copy="contact@qaymaqgames.com" data-i18n="hero.copy">Copy Email</button>
+            <a href="https://www.linkedin.com/in/roman-polyansky-4b987a25a/" target="_blank" rel="noopener noreferrer" class="btn-text">LinkedIn -></a>
+          </div>
+
+          <div class="metrics-strip">
+            <div class="metric">
+              <strong>6+</strong>
+              <span data-i18n="m.exp">Years in Gamedev</span>
+            </div>
+            <div class="metric">
+              <strong>3</strong>
+              <span data-i18n="m.live">Google Play Releases</span>
+            </div>
+            <div class="metric">
+              <strong>24</strong>
+              <span data-i18n="m.team">Specialists Led</span>
+            </div>
+            <div class="metric">
+              <strong>-30%</strong>
+              <span data-i18n="m.ai">Prototype Cycle (AI)</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-deck-col">
+          <div class="deck-hint" data-i18n="hero.deckHint">Click a card to inspect or deal next</div>
+          <div class="card-hand" id="heroDeck">
+            <article class="deck-card is-front" data-game="ma2">
+              <div class="deck-card-art">
+                <img src="assets/games/ma2_feat.webp" alt="Modular Arena 2">
+                <span class="deck-num">I</span>
+              </div>
+              <div class="deck-card-info">
+                <span class="deck-tag">7x5 Tactical Auto-Battler</span>
+                <h3>Modular Arena 2</h3>
+                <p data-i18n="ma2.short">Mech assembly, energy economy &amp; 15-battle expeditions.</p>
+              </div>
+            </article>
+
+            <article class="deck-card is-mid" data-game="kh">
+              <div class="deck-card-art">
+                <img src="assets/games/kh_feat.webp" alt="The Knight and the Hamster">
+                <span class="deck-num">II</span>
+              </div>
+              <div class="deck-card-info">
+                <span class="deck-tag">Roguelite Deckbuilder</span>
+                <h3>The Knight &amp; the Hamster</h3>
+                <p data-i18n="kh.short">Card synergy combat, active parry &amp; village meta.</p>
+              </div>
+            </article>
+
+            <article class="deck-card is-back" data-game="oz">
+              <div class="deck-card-art">
+                <img src="assets/games/oz_feat.jpg" alt="Outpost Zero">
+                <span class="deck-num">III</span>
+              </div>
+              <div class="deck-card-info">
+                <span class="deck-tag">Squad Grid Survival</span>
+                <h3>Outpost Zero</h3>
+                <p data-i18n="oz.short">5x7 merge tactics, wave buffs &amp; campaign pacing.</p>
+              </div>
+            </article>
+          </div>
+          <div class="deck-controls">
+            <button type="button" class="btn-outline btn-sm" id="dealNextBtn" data-i18n="hero.deal">Cycle Card -></button>
+            <button type="button" class="btn-lacquer btn-sm" id="inspectFrontBtn" data-i18n="hero.inspect">Open Case Study</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="work">
+      <div class="wrap">
+        <div class="section-intro">
+          <span class="eyebrow">01 / PORTFOLIO ARCHIVE</span>
+          <h2 class="section-heading" data-i18n="work.title">Shipped Titles &amp; Prototypes</h2>
+        </div>
+
+        <div class="editorial-rows">
+          <article class="ed-row" data-game="ma2">
+            <div class="ed-num">01</div>
+            <div class="ed-thumb"><img src="assets/games/ma2_feat.webp" alt="Modular Arena 2" loading="lazy"></div>
+            <div class="ed-body">
+              <div class="ed-meta">
+                <span>Qaymaq Games - Google Play</span>
+                <span class="ed-pill">Tactical Auto-Battler</span>
+              </div>
+              <h3>Modular Arena 2</h3>
+              <p data-i18n="ma2.full">Spatial 7x5 grid mech assembly with energy/heat trade-offs, weapon synergies, 15-battle expeditions, and hybrid IAA/IAP monetization.</p>
+            </div>
+            <div class="ed-cta">
+              <button type="button" class="btn-outline btn-sm open-case" data-game="ma2" data-i18n="work.inspect">Inspect</button>
+              <a href="https://play.google.com/store/apps/details?id=com.qaymaqgames.modulararena2" target="_blank" rel="noopener noreferrer" class="btn-text">Play Store -></a>
+            </div>
+          </article>
+
+          <article class="ed-row" data-game="kh">
+            <div class="ed-num">02</div>
+            <div class="ed-thumb"><img src="assets/games/kh_feat.webp" alt="The Knight and the Hamster" loading="lazy"></div>
+            <div class="ed-body">
+              <div class="ed-meta">
+                <span>Qaymaq Games - Google Play + Web</span>
+                <span class="ed-pill">Roguelite Deckbuilder</span>
+              </div>
+              <h3>The Knight &amp; the Hamster</h3>
+              <p data-i18n="kh.full">Card-driven roguelite combining automated combat with timed parry skill checks, companion buffs, and long-term village restoration.</p>
+            </div>
+            <div class="ed-cta">
+              <button type="button" class="btn-outline btn-sm open-case" data-game="kh" data-i18n="work.inspect">Inspect</button>
+              <a href="https://www.qaymaqgames.com/knight-hamster/play" target="_blank" rel="noopener noreferrer" class="btn-text" data-i18n="work.demo">Web Demo -></a>
+            </div>
+          </article>
+
+          <article class="ed-row" data-game="oz">
+            <div class="ed-num">03</div>
+            <div class="ed-thumb"><img src="assets/games/oz_feat.jpg" alt="Outpost Zero" loading="lazy"></div>
+            <div class="ed-body">
+              <div class="ed-meta">
+                <span>Qaymaq Games - Google Play + Web</span>
+                <span class="ed-pill">Squad Survival</span>
+              </div>
+              <h3>Outpost Zero</h3>
+              <p data-i18n="oz.full">Tactical 5x7 unit merge defense with wave-based roguelite buff drafting, escalating enemy pressure, and campaign progression.</p>
+            </div>
+            <div class="ed-cta">
+              <button type="button" class="btn-outline btn-sm open-case" data-game="oz" data-i18n="work.inspect">Inspect</button>
+              <a href="https://www.qaymaqgames.com/outpost-zero/play" target="_blank" rel="noopener noreferrer" class="btn-text" data-i18n="work.demo">Web Demo -></a>
+            </div>
+          </article>
+        </div>
+
+        <div class="studio-notes">
+          <div class="note-card">
+            <span class="note-tag">VR SATOBATO GAMES</span>
+            <h4 data-i18n="note.vrTitle">Medieval VR Knight Combat</h4>
+            <p data-i18n="note.vrDesc">Concept to investor-validated vertical slice: physics melee loop, ranked progression, and AI spec/art pipelines (-30% prototyping time).</p>
+          </div>
+          <div class="note-card">
+            <span class="note-tag">PANORAMIK GAMES LTD</span>
+            <h4 data-i18n="note.panoTitle">Mobile F2P Online (1M+ Audience)</h4>
+            <p data-i18n="note.panoDesc">Owned hero abilities, combat economy math, and FTUE funnel analysis - driving D1/D7 retention uplift during playtests.</p>
+          </div>
+          <div class="note-card">
+            <span class="note-tag">ANOTHER WORLD / INDIE</span>
+            <h4 data-i18n="note.indieTitle">Free-Roam VR &amp; Top-Down Action</h4>
+            <p data-i18n="note.indieDesc">Delivered playable combat MVPs with AI state machines, level pacing, and rapid player feedback iterations.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-paper" id="chronicle">
+      <div class="wrap">
+        <div class="section-intro">
+          <span class="eyebrow">02 / CAREER LEDGER</span>
+          <h2 class="section-heading" data-i18n="chron.title">Experience &amp; Leadership</h2>
+        </div>
+
+        <div class="ledger">
+          <div class="ledger-row">
+            <div class="ledger-date">Nov 2025 - Present</div>
+            <div class="ledger-role">
+              <h3 data-i18n="exp.qaymaqRole">Founder &amp; Lead Game Designer / Producer</h3>
+              <span>Qaymaq Games (IT Park Uzbekistan)</span>
+            </div>
+            <p class="ledger-desc" data-i18n="exp.qaymaqDesc">Founded resident studio, shipped 3 titles to Google Play, designed core loops, F2P economies, and hybrid IAA/IAP monetization.</p>
+          </div>
+
+          <div class="ledger-row">
+            <div class="ledger-date">Dec 2025 - Sep 2026</div>
+            <div class="ledger-role">
+              <h3 data-i18n="exp.ucaRole">Senior Project / Product Manager</h3>
+              <span>Uzbekistan Creative Association (UCA)</span>
+            </div>
+            <p class="ledger-desc" data-i18n="exp.ucaDesc">Led 4 cross-functional teams (20-24 specialists) across 5 parallel products. Built Scrum delivery and RICE prioritization from scratch.</p>
+          </div>
+
+          <div class="ledger-row">
+            <div class="ledger-date">Jul 2023 - Sep 2025</div>
+            <div class="ledger-role">
+              <h3 data-i18n="exp.vrRole">Product / Project Manager</h3>
+              <span>VR Satobato Games</span>
+            </div>
+            <p class="ledger-desc" data-i18n="exp.vrDesc">Owned VR knight combat product vision through vertical slice delivery and integrated GenAI workflows (-30% prototyping time).</p>
+          </div>
+
+          <div class="ledger-row">
+            <div class="ledger-date">Oct 2022 - May 2023</div>
+            <div class="ledger-role">
+              <h3 data-i18n="exp.panoRole">Game Designer (Feature Owner)</h3>
+              <span>Panoramik Games Ltd</span>
+            </div>
+            <p class="ledger-desc" data-i18n="exp.panoDesc">Designed combat abilities, balance economy, and FTUE tuning for a live mobile F2P title with measurable retention gains.</p>
+          </div>
+
+          <div class="ledger-row">
+            <div class="ledger-date">2018 - 2022</div>
+            <div class="ledger-role">
+              <h3 data-i18n="exp.earlyRole">Game Designer</h3>
+              <span>Another World &amp; Indie Projects</span>
+            </div>
+            <p class="ledger-desc" data-i18n="exp.earlyDesc">Created free-roam VR shooter MVP and a 3-level Hotline Miami inspired top-down action vertical slice.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="craft">
+      <div class="wrap">
+        <div class="section-intro">
+          <span class="eyebrow">03 / DISCIPLINES</span>
+          <h2 class="section-heading" data-i18n="craft.title">Design &amp; Production Craft</h2>
+        </div>
+
+        <div class="craft-cols">
+          <div class="craft-box">
+            <span class="craft-idx">01</span>
+            <h3 data-i18n="craft.c1Title">Systems &amp; Economy</h3>
+            <p data-i18n="craft.c1Desc">Core &amp; meta loops, combat formulas, RTP/probability tuning, reward engines, retention D1/D7/D30, GDDs &amp; wireframes.</p>
+          </div>
+          <div class="craft-box">
+            <span class="craft-idx">02</span>
+            <h3 data-i18n="craft.c2Title">Product &amp; Delivery</h3>
+            <p data-i18n="craft.c2Desc">Vertical slice scoping, Agile/Scrum setup, RICE/ICE scoring, cross-functional leadership (20+ people), and A/B validation.</p>
+          </div>
+          <div class="craft-box">
+            <span class="craft-idx">03</span>
+            <h3 data-i18n="craft.c3Title">AI &amp; Modern Stack</h3>
+            <p data-i18n="craft.c3Desc">LLM spec/content automation, Figma, Miro, Notion, Jira, Unity workflows, Google Play Console, and monetization SDKs.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section contact-band" id="contact">
+      <div class="wrap contact-wrap">
+        <div>
+          <span class="eyebrow">04 / DIRECT LINE</span>
+          <h2 class="section-heading" data-i18n="contact.title">Open for Senior GD &amp; Product Roles</h2>
+          <p class="contact-sub" data-i18n="contact.sub">Based in Tashkent, Uzbekistan. Available for remote international teams or relocation.</p>
+        </div>
+        <div class="contact-actions">
+          <a href="https://t.me/P01000" target="_blank" rel="noopener noreferrer" class="c-link">Telegram: @P01000</a>
+          <a href="https://www.linkedin.com/in/roman-polyansky-4b987a25a/" target="_blank" rel="noopener noreferrer" class="c-link">LinkedIn Profile</a>
+          <button type="button" class="c-link" data-copy="contact@qaymaqgames.com">Email: contact@qaymaqgames.com</button>
+          <a href="tel:+998500153929" class="c-link">Phone: +998 50 015 39 29</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer-inner">
+      <span>Roman Polyansky - Game Designer &amp; Product Manager</span>
+      <span>Style 02: Dark Ink Atelier</span>
+    </div>
+  </footer>
+
+  <!-- Modal -->
+  <div class="modal-backdrop" id="gameModal" hidden aria-hidden="true">
+    <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button type="button" class="modal-x" id="modalClose" aria-label="Close">x</button>
+      <div class="modal-cols">
+        <div>
+          <div class="modal-frame"><img id="modalMainImg" src="" alt="Screenshot"></div>
+          <div class="modal-thumbs" id="modalThumbs"></div>
+        </div>
+        <div>
+          <span class="eyebrow" id="modalTag"></span>
+          <h2 id="modalTitle" style="font-family:var(--font-serif); margin:6px 0 4px;"></h2>
+          <p id="modalGenre" style="color:var(--gold); font-size:13px; margin-bottom:14px;"></p>
+          <h4 class="m-h4" data-i18n="modal.loop">Core Loop</h4>
+          <p id="modalLoop" class="m-p"></p>
+          <h4 class="m-h4" data-i18n="modal.focus">Design &amp; Product Focus</h4>
+          <ul id="modalBullets" class="m-ul"></ul>
+          <div id="modalLinks" class="m-links"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Floating Style Switcher -->
+  <div class="style-dock" role="navigation" aria-label="Visual style variants">
+    <span class="dock-label">Style:</span>
+    <a href="index.html" class="dock-pill">1. Tactical HUD</a>
+    <a href="v2.html" class="dock-pill is-active">2. Ink Atelier</a>
+    <a href="v3.html" class="dock-pill">3. Arcade Bento</a>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="v2.js"></script>
+</body>
+</html>

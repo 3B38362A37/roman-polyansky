@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Roman Polyansky - Arcade Bento Portfolio</title>
+  <meta name="description" content="Lead Game Designer & Product Manager. F2P economies, core loops, vertical slices, and 3 live titles on Google Play.">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Silkscreen:wght@400;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="v3.css">
+</head>
+<body>
+  <div class="grid-bg" aria-hidden="true"></div>
+
+  <header class="arc-header">
+    <div class="wrap arc-head-inner">
+      <a href="#top" class="arc-brand">
+        <span class="arc-chip">P1</span>
+        <span>ROMAN.GD</span>
+      </a>
+
+      <nav class="arc-nav">
+        <a href="#games" data-i18n="nav.games">Cartridges</a>
+        <a href="#skills" data-i18n="nav.skills">Skill Tree</a>
+        <a href="#xp" data-i18n="nav.xp">XP Log</a>
+        <a href="#contact" data-i18n="nav.contact">Co-Op</a>
+      </nav>
+
+      <div class="arc-right">
+        <div class="lang-box">
+          <button type="button" class="lang-btn is-active" data-lang="en">EN</button>
+          <button type="button" class="lang-btn" data-lang="ru">RU</button>
+        </div>
+        <a href="https://t.me/P01000" target="_blank" rel="noopener noreferrer" class="arc-btn arc-btn-lime" data-i18n="nav.cta">START CHAT</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="wrap bento-hero">
+        <div class="bento-tile bento-main">
+          <div class="pixel-badge">
+            <span class="dot-lime"></span>
+            <span data-i18n="hero.badge">READY FOR PLAYER ONE - TASHKENT / REMOTE</span>
+          </div>
+          <h1>
+            Roman Polyansky
+            <span class="lime-line" data-i18n="hero.role">Lead Game Designer &amp; Product Manager</span>
+          </h1>
+          <p class="hero-copy" data-i18n="hero.copy">
+            6+ years building core loops, F2P economies, combat math, and shipping vertical slices &amp; live Google Play titles with teams up to 24 people.
+          </p>
+          <div class="hero-btns">
+            <a href="https://t.me/P01000" target="_blank" rel="noopener noreferrer" class="arc-btn arc-btn-lime" data-i18n="hero.tg">Telegram @P01000</a>
+            <a href="https://www.linkedin.com/in/roman-polyansky-4b987a25a/" target="_blank" rel="noopener noreferrer" class="arc-btn arc-btn-dark">LinkedIn -></a>
+            <button type="button" class="arc-btn arc-btn-dark" data-copy="contact@qaymaqgames.com" data-i18n="hero.email">Copy Email</button>
+          </div>
+        </div>
+
+        <div class="bento-tile bento-loop">
+          <div class="tile-top">
+            <span class="pixel-tag">SYSTEMS PREVIEW</span>
+            <div class="mode-tabs" role="tablist">
+              <button type="button" class="mode-tab is-active" data-mode="loop" data-i18n="mode.loop">Loop</button>
+              <button type="button" class="mode-tab" data-mode="econ" data-i18n="mode.econ">Economy</button>
+              <button type="button" class="mode-tab" data-mode="prod" data-i18n="mode.prod">Delivery</button>
+            </div>
+          </div>
+          <div class="loop-stage" id="loopStage"></div>
+        </div>
+
+        <div class="bento-tile bento-stat stat-lime">
+          <span class="stat-k">6+</span>
+          <span class="stat-l" data-i18n="s.exp">Years Gamedev</span>
+        </div>
+        <div class="bento-tile bento-stat stat-violet">
+          <span class="stat-k">3</span>
+          <span class="stat-l" data-i18n="s.live">Google Play Live</span>
+        </div>
+        <div class="bento-tile bento-stat stat-pink">
+          <span class="stat-k">24</span>
+          <span class="stat-l" data-i18n="s.team">Max Team Size</span>
+        </div>
+        <div class="bento-tile bento-stat stat-cyan">
+          <span class="stat-k">-30%</span>
+          <span class="stat-l" data-i18n="s.ai">AI Prototype Time</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="games">
+      <div class="wrap">
+        <div class="sec-head">
+          <span class="pixel-tag">STAGE 01 // CARTRIDGES</span>
+          <h2 data-i18n="games.title">Shipped Games &amp; Playable Demos</h2>
+        </div>
+
+        <div class="cart-grid">
+          <article class="cart-card" data-game="ma2">
+            <div class="cart-top">
+              <span class="cart-slot">SLOT 01</span>
+              <span class="cart-status">LIVE</span>
+            </div>
+            <div class="cart-art">
+              <img src="assets/games/ma2_feat.webp" alt="Modular Arena 2" loading="lazy">
+            </div>
+            <div class="cart-body">
+              <div class="cart-title-row">
+                <img src="assets/games/ma2_icon.webp" alt="Icon" width="42" height="42">
+                <div>
+                  <h3>Modular Arena 2</h3>
+                  <span data-i18n="ma2.genre">Mech Grid Auto-Battler</span>
+                </div>
+              </div>
+              <p data-i18n="ma2.desc">7x5 spatial inventory tactics, energy &amp; heat limits, weapon synergies, and 15-battle expeditions.</p>
+              <div class="cart-btns">
+                <button type="button" class="arc-btn arc-btn-lime btn-sm open-modal" data-game="ma2" data-i18n="games.inspect">INSPECT</button>
+                <a href="https://play.google.com/store/apps/details?id=com.qaymaqgames.modulararena2" target="_blank" rel="noopener noreferrer" class="arc-btn arc-btn-dark btn-sm">PLAY STORE</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="cart-card" data-game="kh">
+            <div class="cart-top">
+              <span class="cart-slot">SLOT 02</span>
+              <span class="cart-status">LIVE + DEMO</span>
+            </div>
+            <div class="cart-art">
+              <img src="assets/games/kh_feat.webp" alt="The Knight and the Hamster" loading="lazy">
+            </div>
+            <div class="cart-body">
+              <div class="cart-title-row">
+                <img src="assets/games/kh_icon.webp" alt="Icon" width="42" height="42">
+                <div>
+                  <h3>The Knight &amp; the Hamster</h3>
+                  <span data-i18n="kh.genre">Roguelite Deckbuilder</span>
+                </div>
+              </div>
+              <p data-i18n="kh.desc">Card combo auto-battles with timed parry skill checks, companion buffs, and village meta loop.</p>
+              <div class="cart-btns">
+                <button type="button" class="arc-btn arc-btn-lime btn-sm open-modal" data-game="kh" data-i18n="games.inspect">INSPECT</button>
+                <a href="https://www.qaymaqgames.com/knight-hamster/play" target="_blank" rel="noopener noreferrer" class="arc-btn arc-btn-dark btn-sm" data-i18n="games.demo">WEB DEMO</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="cart-card" data-game="oz">
+            <div class="cart-top">
+              <span class="cart-slot">SLOT 03</span>
+              <span class="cart-status">LIVE + DEMO</span>
+            </div>
+            <div class="cart-art">
+              <img src="assets/games/oz_feat.jpg" alt="Outpost Zero" loading="lazy">
+            </div>
+            <div class="cart-body">
+              <div class="cart-title-row">
+                <img src="assets/games/oz_icon.png" alt="Icon" width="42" height="42">
+                <div>
+                  <h3>Outpost Zero</h3>
+                  <span data-i18n="oz.genre">Tactical Squad Survival</span>
+                </div>
+              </div>
+              <p data-i18n="oz.desc">5x7 tactical unit merge defense, wave buff drafting, and escalating enemy pressure curves.</p>
+              <div class="cart-btns">
+                <button type="button" class="arc-btn arc-btn-lime btn-sm open-modal" data-game="oz" data-i18n="games.inspect">INSPECT</button>
+                <a href="https://www.qaymaqgames.com/outpost-zero/play" target="_blank" rel="noopener noreferrer" class="arc-btn arc-btn-dark btn-sm" data-i18n="games.demo">WEB DEMO</a>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="sub-cases">
+          <div class="sub-case">
+            <span class="pixel-tag">VR SATOBATO</span>
+            <h4 data-i18n="sub.vrTitle">VR Knight Combat Vertical Slice</h4>
+            <p data-i18n="sub.vrDesc">Physics melee loop, ranked system &amp; AI spec pipeline (-30% time).</p>
+          </div>
+          <div class="sub-case">
+            <span class="pixel-tag">PANORAMIK GAMES</span>
+            <h4 data-i18n="sub.panoTitle">Mobile F2P Online (1M+ Users)</h4>
+            <p data-i18n="sub.panoDesc">Hero abilities, combat math rebalance &amp; D1/D7 retention uplift.</p>
+          </div>
+          <div class="sub-case">
+            <span class="pixel-tag">ANOTHER WORLD / INDIE</span>
+            <h4 data-i18n="sub.indieTitle">VR Free-Roam &amp; Top-Down Action</h4>
+            <p data-i18n="sub.indieDesc">AI state machines, 3-level vertical slice &amp; playtest loops.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="skills">
+      <div class="wrap">
+        <div class="sec-head sec-head-flex">
+          <div>
+            <span class="pixel-tag">STAGE 02 // SKILL TREE</span>
+            <h2 data-i18n="skills.title">Character Attributes</h2>
+          </div>
+          <div class="filter-pills">
+            <button type="button" class="f-pill is-active" data-filter="all" data-i18n="f.all">All</button>
+            <button type="button" class="f-pill" data-filter="gd" data-i18n="f.gd">Game Design</button>
+            <button type="button" class="f-pill" data-filter="pm" data-i18n="f.pm">Production</button>
+            <button type="button" class="f-pill" data-filter="ai" data-i18n="f.ai">AI &amp; Stack</button>
+          </div>
+        </div>
+
+        <div class="skill-bars" id="skillBars">
+          <div class="sk-card" data-cat="gd">
+            <div class="sk-top"><span data-i18n="sk.1">Core &amp; Meta Loop Design</span><b>96%</b></div>
+            <div class="sk-track"><div class="sk-fill lime" style="width:96%"></div></div>
+          </div>
+          <div class="sk-card" data-cat="gd">
+            <div class="sk-top"><span data-i18n="sk.2">F2P Economy, Balance &amp; RTP Math</span><b>92%</b></div>
+            <div class="sk-track"><div class="sk-fill lime" style="width:92%"></div></div>
+          </div>
+          <div class="sk-card" data-cat="gd">
+            <div class="sk-top"><span data-i18n="sk.3">Retention (D1/D7/D30) &amp; FTUE Funnels</span><b>90%</b></div>
+            <div class="sk-track"><div class="sk-fill lime" style="width:90%"></div></div>
+          </div>
+          <div class="sk-card" data-cat="pm">
+            <div class="sk-top"><span data-i18n="sk.4">Vertical Slice Delivery &amp; Scope Control</span><b>95%</b></div>
+            <div class="sk-track"><div class="sk-fill violet" style="width:95%"></div></div>
+          </div>
+          <div class="sk-card" data-cat="pm">
+            <div class="sk-top"><span data-i18n="sk.5">Scrum / Agile &amp; RICE Prioritization (20+ Team)</span><b>94%</b></div>
+            <div class="sk-track"><div class="sk-fill violet" style="width:94%"></div></div>
+          </div>
+          <div class="sk-card" data-cat="ai">
+            <div class="sk-top"><span data-i18n="sk.6">GenAI / LLM Asset &amp; Spec Pipelines</span><b>93%</b></div>
+            <div class="sk-track"><div class="sk-fill pink" style="width:93%"></div></div>
+          </div>
+          <div class="sk-card" data-cat="ai">
+            <div class="sk-top"><span data-i18n="sk.7">Jira, Notion, Figma, Miro, Unity Workflow</span><b>91%</b></div>
+            <div class="sk-track"><div class="sk-fill pink" style="width:91%"></div></div>
+          </div>
+          <div class="sk-card" data-cat="gd">
+            <div class="sk-top"><span data-i18n="sk.8">GDDs, Feature Specs &amp; Wireframes</span><b>95%</b></div>
+            <div class="sk-track"><div class="sk-fill lime" style="width:95%"></div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="xp">
+      <div class="wrap">
+        <div class="sec-head">
+          <span class="pixel-tag">STAGE 03 // XP LOG</span>
+          <h2 data-i18n="xp.title">Career Progression</h2>
+        </div>
+
+        <div class="xp-list">
+          <div class="xp-row">
+            <span class="xp-yr">2025 - NOW</span>
+            <div>
+              <h3 data-i18n="exp.qaymaqRole">Founder &amp; Lead Game Designer - Qaymaq Games</h3>
+              <p data-i18n="exp.qaymaqDesc">IT Park resident studio. Shipped 3 games to Google Play, built F2P economy &amp; IAA/IAP monetization.</p>
+            </div>
+          </div>
+          <div class="xp-row">
+            <span class="xp-yr">2025 - 2026</span>
+            <div>
+              <h3 data-i18n="exp.ucaRole">Senior PM - Uzbekistan Creative Association</h3>
+              <p data-i18n="exp.ucaDesc">Managed 5 parallel games across 4 teams (20-24 people). Built Scrum and RICE scoring from zero.</p>
+            </div>
+          </div>
+          <div class="xp-row">
+            <span class="xp-yr">2023 - 2025</span>
+            <div>
+              <h3 data-i18n="exp.vrRole">Product / Project Manager - VR Satobato Games</h3>
+              <p data-i18n="exp.vrDesc">Delivered VR knight combat vertical slice and cut prototyping cycle by 30% via GenAI tools.</p>
+            </div>
+          </div>
+          <div class="xp-row">
+            <span class="xp-yr">2022 - 2023</span>
+            <div>
+              <h3 data-i18n="exp.panoRole">Game Designer - Panoramik Games Ltd</h3>
+              <p data-i18n="exp.panoDesc">Owned combat abilities, F2P balance, and FTUE funnels on a live mobile game (D1/D7 uplift).</p>
+            </div>
+          </div>
+          <div class="xp-row">
+            <span class="xp-yr">2018 - 2022</span>
+            <div>
+              <h3 data-i18n="exp.earlyRole">Game Designer - Another World &amp; Indie</h3>
+              <p data-i18n="exp.earlyDesc">Shipped VR free-roam shooter MVP and a 3-level top-down action vertical slice.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="contact">
+      <div class="wrap">
+        <div class="coop-box">
+          <div>
+            <span class="pixel-tag">STAGE 04 // INSERT COIN</span>
+            <h2 data-i18n="coop.title">Ready to Join Your Party</h2>
+            <p data-i18n="coop.desc">Senior Game Designer, Lead Game Designer, or Product Manager. Remote or relocation from Tashkent.</p>
+          </div>
+          <div class="coop-links">
+            <a href="https://t.me/P01000" target="_blank" rel="noopener noreferrer" class="arc-btn arc-btn-lime">Telegram @P01000</a>
+            <a href="https://www.linkedin.com/in/roman-polyansky-4b987a25a/" target="_blank" rel="noopener noreferrer" class="arc-btn arc-btn-dark">LinkedIn</a>
+            <button type="button" class="arc-btn arc-btn-dark" data-copy="contact@qaymaqgames.com">contact@qaymaqgames.com</button>
+            <a href="tel:+998500153929" class="arc-btn arc-btn-dark">+998 50 015 39 29</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="arc-footer">
+    <div class="wrap arc-foot-in">
+      <span>Roman Polyansky - Game Designer &amp; Product Manager</span>
+      <span class="pixel-tag">STYLE 03: ARCADE BENTO</span>
+    </div>
+  </footer>
+
+  <!-- Modal -->
+  <div class="modal-backdrop" id="gameModal" hidden aria-hidden="true">
+    <div class="modal-box" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button type="button" class="modal-close" id="modalClose" aria-label="Close">X</button>
+      <div class="modal-cols">
+        <div>
+          <div class="modal-stage"><img id="modalMainImg" src="" alt="Screenshot"></div>
+          <div class="modal-thumbs" id="modalThumbs"></div>
+        </div>
+        <div>
+          <span class="pixel-tag" id="modalTag"></span>
+          <h2 id="modalTitle" style="margin:6px 0 4px;"></h2>
+          <p id="modalGenre" style="color:var(--lime); font-size:13px; margin-bottom:14px;"></p>
+          <h4 class="m-h" data-i18n="modal.loop">Core Loop</h4>
+          <p id="modalLoop" class="m-p"></p>
+          <h4 class="m-h" data-i18n="modal.focus">Design &amp; Product Focus</h4>
+          <ul id="modalBullets" class="m-ul"></ul>
+          <div id="modalLinks" class="m-links"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Floating Style Switcher -->
+  <div class="style-dock" role="navigation" aria-label="Visual style variants">
+    <span class="dock-label">Style:</span>
+    <a href="index.html" class="dock-pill">1. Tactical HUD</a>
+    <a href="v2.html" class="dock-pill">2. Ink Atelier</a>
+    <a href="v3.html" class="dock-pill is-active">3. Arcade Bento</a>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="v3.js"></script>
+</body>
+</html>
