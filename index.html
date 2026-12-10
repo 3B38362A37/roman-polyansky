@@ -182,8 +182,8 @@
               <span data-i18n="bar.proj">Parallel Games</span>
             </div>
             <div class="bar-col">
-              <div class="bar-track"><div class="bar-fill fill-steel" style="height:66%"></div></div>
-              <strong>3</strong>
+              <div class="bar-track"><div class="bar-fill fill-steel" style="height:88%"></div></div>
+              <strong>8+</strong>
               <span data-i18n="bar.live">Live G-Play</span>
             </div>
           </div>
@@ -263,14 +263,126 @@
       <section class="section-block" id="games">
         <div class="section-banner clay-card card-ivory">
           <div>
-            <span class="mono-label">// 02. SHIPPED &amp; PLAYABLE PROJECTS</span>
+            <span class="mono-label">// 02. SHIPPED GAMES, VR SHOOTERS &amp; CLIENT WORK</span>
             <h2 data-i18n="games.title">Games &amp; Case Studies</h2>
           </div>
           <p data-i18n="games.sub">Click any game card to inspect screenshots, core loops, and design decisions.</p>
         </div>
 
-        <div class="games-grid">
-          <article class="clay-card card-ivory game-tile" data-game="ma2" tabindex="0">
+        <div class="clay-filter-bar" role="tablist" aria-label="Filter projects">
+          <button type="button" class="clay-btn clay-btn-coral btn-sm p-filter is-active" data-pcat="all" data-i18n="pf.all">All Projects (10+)</button>
+          <button type="button" class="clay-btn clay-btn-ivory btn-sm p-filter" data-pcat="mobile" data-i18n="pf.mobile">Mobile &amp; Strategy (8)</button>
+          <button type="button" class="clay-btn clay-btn-ivory btn-sm p-filter" data-pcat="vr" data-i18n="pf.vr">VR Shooters (2)</button>
+          <button type="button" class="clay-btn clay-btn-ivory btn-sm p-filter" data-pcat="client" data-i18n="pf.client">Custom &amp; Client</button>
+        </div>
+
+        <div class="games-grid" id="gamesGrid">
+          <article class="clay-card card-ivory game-tile" data-game="mightyparty" data-pcat="mobile" tabindex="0">
+            <div class="game-screen">
+              <img src="assets/games/mightyparty_shot1.webp" alt="Mighty Party" loading="lazy">
+              <span class="tactile-tag tag-mint">Panoramik</span>
+            </div>
+            <div class="game-content">
+              <div class="game-top">
+                <img src="assets/games/mightyparty_icon.png" alt="Mighty Party icon" width="46" height="46">
+                <div>
+                  <h3>Mighty Party</h3>
+                  <span data-i18n="mp.genre">Tactical Card RPG</span>
+                </div>
+              </div>
+              <p data-i18n="mp.desc">Turn-based grid strategy &amp; RPG hero battles. Worked on hero abilities, combat formulas, FTUE funnels, and balance economy.</p>
+              <div class="game-btns">
+                <button type="button" class="clay-btn clay-btn-coral btn-sm open-modal" data-game="mightyparty" data-i18n="games.inspect">Inspect Design</button>
+                <a href="https://play.google.com/store/apps/details?id=com.panoramik.mightyparty" target="_blank" rel="noopener noreferrer" class="clay-btn clay-btn-ivory btn-sm" onclick="event.stopPropagation()">Google Play</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="clay-card card-ivory game-tile" data-game="autobrawl" data-pcat="mobile" tabindex="0">
+            <div class="game-screen">
+              <img src="assets/games/autobrawl_shot1.webp" alt="Auto Brawl Chess" loading="lazy">
+              <span class="tactile-tag tag-mint">Panoramik</span>
+            </div>
+            <div class="game-content">
+              <div class="game-top">
+                <img src="assets/games/autobrawl_icon.png" alt="Auto Brawl Chess icon" width="46" height="46">
+                <div>
+                  <h3>Auto Brawl Chess</h3>
+                  <span data-i18n="abc.genre">Auto-Battler RPG</span>
+                </div>
+              </div>
+              <p data-i18n="abc.desc">Fast-paced auto-chess battles with hero synergies, abilities, equipment progression, and competitive PvP balancing.</p>
+              <div class="game-btns">
+                <button type="button" class="clay-btn clay-btn-coral btn-sm open-modal" data-game="autobrawl" data-i18n="games.inspect">Inspect Design</button>
+                <a href="https://play.google.com/store/apps/details?id=com.panoramik.autochess" target="_blank" rel="noopener noreferrer" class="clay-btn clay-btn-ivory btn-sm" onclick="event.stopPropagation()">Google Play</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="clay-card card-ivory game-tile" data-game="crosslight" data-pcat="mobile" tabindex="0">
+            <div class="game-screen">
+              <img src="assets/games/crosslight_shot1.webp" alt="Crosslight" loading="lazy">
+              <span class="tactile-tag tag-amber">ITICGames / UCA</span>
+            </div>
+            <div class="game-content">
+              <div class="game-top">
+                <img src="assets/games/crosslight_icon.png" alt="Crosslight icon" width="46" height="46">
+                <div>
+                  <h3>Crosslight</h3>
+                  <span data-i18n="cl.genre">Tactical Traffic Puzzle</span>
+                </div>
+              </div>
+              <p data-i18n="cl.desc">Tactical city intersection &amp; traffic light management puzzle balancing car flow, speed curves, and escalating level pressure.</p>
+              <div class="game-btns">
+                <button type="button" class="clay-btn clay-btn-coral btn-sm open-modal" data-game="crosslight" data-i18n="games.inspect">Inspect Design</button>
+                <a href="https://play.google.com/store/apps/details?id=com.ITICGames.Crosslight" target="_blank" rel="noopener noreferrer" class="clay-btn clay-btn-ivory btn-sm" onclick="event.stopPropagation()">Google Play</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="clay-card card-ivory game-tile" data-game="sehrlandiya" data-pcat="mobile" tabindex="0">
+            <div class="game-screen">
+              <img src="assets/games/sehrlandiya_shot1.webp" alt="Sehrlandiya" loading="lazy">
+              <span class="tactile-tag tag-amber">ITICGames / UCA</span>
+            </div>
+            <div class="game-content">
+              <div class="game-top">
+                <img src="assets/games/sehrlandiya_icon.png" alt="Sehrlandiya icon" width="46" height="46">
+                <div>
+                  <h3>Sehrlandiya</h3>
+                  <span data-i18n="sl.genre">Adventure Action</span>
+                </div>
+              </div>
+              <p data-i18n="sl.desc">Story-driven adventure across eras where four heroes recover a stolen time machine. Directed multi-team mobile production.</p>
+              <div class="game-btns">
+                <button type="button" class="clay-btn clay-btn-coral btn-sm open-modal" data-game="sehrlandiya" data-i18n="games.inspect">Inspect Design</button>
+                <a href="https://play.google.com/store/apps/details?id=com.ITICGame.Sehirlandiya" target="_blank" rel="noopener noreferrer" class="clay-btn clay-btn-ivory btn-sm" onclick="event.stopPropagation()">Google Play</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="clay-card card-ivory game-tile" data-game="boyota" data-pcat="mobile" tabindex="0">
+            <div class="game-screen">
+              <img src="assets/games/boyota_shot1.webp" alt="BoyOta" loading="lazy">
+              <span class="tactile-tag tag-amber">ITICGames / UCA</span>
+            </div>
+            <div class="game-content">
+              <div class="game-top">
+                <img src="assets/games/boyota_icon.png" alt="BoyOta icon" width="46" height="46">
+                <div>
+                  <h3>BoyOta</h3>
+                  <span data-i18n="bo.genre">City Economy Sim</span>
+                </div>
+              </div>
+              <p data-i18n="bo.desc">City-builder &amp; financial literacy simulation: manage budgets, infrastructure, taxes, ecology, and citizen happiness.</p>
+              <div class="game-btns">
+                <button type="button" class="clay-btn clay-btn-coral btn-sm open-modal" data-game="boyota" data-i18n="games.inspect">Inspect Design</button>
+                <a href="https://play.google.com/store/apps/details?id=com.ITICGames.BoyOta" target="_blank" rel="noopener noreferrer" class="clay-btn clay-btn-ivory btn-sm" onclick="event.stopPropagation()">Google Play</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="clay-card card-ivory game-tile" data-game="ma2" data-pcat="mobile" tabindex="0">
             <div class="game-screen">
               <img src="assets/games/ma2_feat.webp" alt="Modular Arena 2" loading="lazy">
               <span class="tactile-tag tag-mint">Google Play</span>
@@ -291,7 +403,7 @@
             </div>
           </article>
 
-          <article class="clay-card card-ivory game-tile" data-game="kh" tabindex="0">
+          <article class="clay-card card-ivory game-tile" data-game="kh" data-pcat="mobile" tabindex="0">
             <div class="game-screen">
               <img src="assets/games/kh_feat.webp" alt="The Knight and the Hamster" loading="lazy">
               <span class="tactile-tag tag-amber">Google Play + Demo</span>
@@ -312,7 +424,7 @@
             </div>
           </article>
 
-          <article class="clay-card card-ivory game-tile" data-game="oz" tabindex="0">
+          <article class="clay-card card-ivory game-tile" data-game="oz" data-pcat="mobile" tabindex="0">
             <div class="game-screen">
               <img src="assets/games/oz_feat.jpg" alt="Outpost Zero" loading="lazy">
               <span class="tactile-tag tag-amber">Google Play + Demo</span>
@@ -329,6 +441,66 @@
               <div class="game-btns">
                 <button type="button" class="clay-btn clay-btn-coral btn-sm open-modal" data-game="oz" data-i18n="games.inspect">Inspect Design</button>
                 <a href="https://www.qaymaqgames.com/outpost-zero/play" target="_blank" rel="noopener noreferrer" class="clay-btn clay-btn-ivory btn-sm" onclick="event.stopPropagation()" data-i18n="games.demo">Web Demo</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="clay-card card-ivory game-tile" data-game="kernel" data-pcat="vr" tabindex="0">
+            <div class="game-screen">
+              <img src="assets/games/kernel_feat.webp" alt="Kernel: Confrontation VR" loading="lazy">
+              <span class="tactile-tag tag-steel">Another World VR</span>
+            </div>
+            <div class="game-content">
+              <div class="game-top">
+                <span class="vr-badge">VR</span>
+                <div>
+                  <h3>Kernel: Confrontation</h3>
+                  <span data-i18n="kn.genre">Free-Roam Tactical Shooter</span>
+                </div>
+              </div>
+              <p data-i18n="kn.desc">Multiplayer Free-Roam VR tactical shooter. Worked on arena combat flow, weapon balance, and live playtest iteration.</p>
+              <div class="game-btns">
+                <button type="button" class="clay-btn clay-btn-coral btn-sm open-modal" data-game="kernel" data-i18n="games.inspect">Inspect Design</button>
+                <a href="https://anotherworldbc.ca/kernel" target="_blank" rel="noopener noreferrer" class="clay-btn clay-btn-ivory btn-sm" onclick="event.stopPropagation()" data-i18n="games.site">Official Page</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="clay-card card-ivory game-tile" data-game="shmooter" data-pcat="vr" tabindex="0">
+            <div class="game-screen">
+              <img src="assets/games/shmooter_feat.webp" alt="Shmooter VR" loading="lazy">
+              <span class="tactile-tag tag-steel">Another World VR</span>
+            </div>
+            <div class="game-content">
+              <div class="game-top">
+                <span class="vr-badge">VR</span>
+                <div>
+                  <h3>Shmooter</h3>
+                  <span data-i18n="sh.genre">Free-Roam Arena Shooter</span>
+                </div>
+              </div>
+              <p data-i18n="sh.desc">Fast-paced PvP/PvE VR shooter across portal arenas. Designed arena flow, combat readability, and enemy pacing.</p>
+              <div class="game-btns">
+                <button type="button" class="clay-btn clay-btn-coral btn-sm open-modal" data-game="shmooter" data-i18n="games.inspect">Inspect Design</button>
+                <a href="https://anotherworldbc.ca/shmooter" target="_blank" rel="noopener noreferrer" class="clay-btn clay-btn-ivory btn-sm" onclick="event.stopPropagation()" data-i18n="games.site">Official Page</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="clay-card card-apricot game-tile game-tile-client" data-pcat="client">
+            <div class="game-content">
+              <div class="game-top">
+                <span class="vr-badge badge-dark">B2B</span>
+                <div>
+                  <h3 data-i18n="clt.title">Custom &amp; Client Projects</h3>
+                  <span data-i18n="clt.sub" style="color:#3d2410;">Contract GameDev, VR &amp; IT Delivery</span>
+                </div>
+              </div>
+              <p data-i18n="clt.desc" style="color:#3d2410;">Delivered commissioned games and interactive software under B2B contracts and NDA - including the VR Satobato medieval knight combat Vertical Slice, turnkey mobile prototypes, GDD/economy architecture, and cross-functional team setup.</p>
+              <div class="client-chips">
+                <span class="tactile-tag tag-dark">VR Vertical Slices</span>
+                <span class="tactile-tag tag-dark">Mobile F2P Prototypes</span>
+                <span class="tactile-tag tag-dark">GDD &amp; Economy</span>
               </div>
             </div>
           </article>

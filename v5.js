@@ -8,6 +8,7 @@
       "nav.cv": "Download CV",
       "hero.badge1": "10 YRS GAMEDEV & IT",
       "hero.badge2": "TEAM LEAD (24 PPL)",
+      "hero.badge3": "8 GOOGLE PLAY + 2 VR",
       "hero.role": "Lead Game Designer & Senior Product / Project Manager",
       "hero.desc": "Hands-on designer and product leader known for extreme ownership, structured documentation (GDDs, master dossiers, release standards), high visual/UI polish, and building accountable, burnout-free teams.",
       "hero.btnCv": "Download CV (PDF)",
@@ -32,6 +33,28 @@
       "el.3d": "High visual bar across HUD hierarchy, art direction, store trailers, and multi-aspect mobile device testing.",
       "el.4t": "Teams & Vertical Slices",
       "el.4d": "1-on-1 culture, burnout prevention, Scrum from zero, AI/LLM pipelines (-30% time), and fast testable MVPs.",
+      "games.note": "CLICK ANY CARD FOR DETAILS & SCREENSHOTS",
+      "pf.all": "All Projects (10+)",
+      "pf.mobile": "Mobile & Strategy (8)",
+      "pf.vr": "VR Shooters (2)",
+      "pf.client": "Custom & Client",
+      "mp.genre": "Panoramik Games - Tactical Card RPG",
+      "mp.desc": "Turn-based grid strategy & RPG hero battles. Worked on hero abilities, combat formulas, FTUE funnels, and balance economy.",
+      "abc.genre": "Panoramik Games - Auto-Battler RPG",
+      "abc.desc": "Fast-paced auto-chess battles with hero synergies, abilities, equipment progression, and competitive PvP balancing.",
+      "cl.genre": "ITICGames / UCA - Tactical Puzzle",
+      "cl.desc": "Tactical city intersection & traffic light management puzzle balancing car flow, speed curves, and escalating level pressure.",
+      "sl.genre": "ITICGames / UCA - Adventure Action",
+      "sl.desc": "Story-driven adventure across eras where four heroes recover a stolen time machine. Directed multi-team mobile production.",
+      "bo.genre": "ITICGames / UCA - City Economy Sim",
+      "bo.desc": "City-builder & financial literacy simulation: manage budgets, infrastructure, taxes, ecology, and citizen happiness.",
+      "kn.genre": "Another World VR - Tactical Shooter",
+      "kn.desc": "Free-roam multiplayer VR tactical shooter. Worked on arena combat flow, weapon feel, enemy/match pacing, and playtest tuning.",
+      "sh.genre": "Another World VR - Arena Shooter",
+      "sh.desc": "Fast-paced free-roam PvP/PvE VR shooter across portal arenas. Designed arena level flow, combat readability, and live playtests.",
+      "clt.title": "Custom & Client Projects",
+      "clt.sub": "Contract GameDev, VR & IT Delivery",
+      "clt.desc": "Delivered commissioned games and interactive software under NDA and B2B contracts - including the VR Satobato medieval knight combat Vertical Slice, turnkey mobile prototypes, GDD/economy architecture, and cross-functional team setup.",
       "ma2.genre": "Tactical Mech Auto-Battler",
       "ma2.desc": "7x5 spatial inventory combat, energy/heat trade-offs, 15-battle expeditions, and hybrid IAA/IAP monetization.",
       "kh.genre": "Roguelite Deckbuilder",
@@ -40,6 +63,7 @@
       "oz.desc": "5x7 unit merge tactics, roguelite buff drafting between waves, and escalating campaign difficulty balance.",
       "games.view": "View More",
       "games.demo": "Web Demo",
+      "games.site": "Official Page",
       "tbl.role": "Role & Studio",
       "tbl.date": "Period",
       "tbl.scope": "Scope & Ownership",
@@ -62,6 +86,7 @@
       "nav.cv": "Скачать CV",
       "hero.badge1": "10 ЛЕТ В ГЕЙМДЕВЕ И IT",
       "hero.badge2": "ЛИД КОМАНД (24 ЧЕЛ)",
+      "hero.badge3": "8 GOOGLE PLAY + 2 VR",
       "hero.role": "Lead Game Designer & Senior Product / Project Manager",
       "hero.desc": "Геймдизайнер-практик и продакт-лид с фокусом на личную ответственность, системную документацию (GDD, мастер-досье, стандарты релизов), высокую планку визуала/UX и управление командами без выгорания.",
       "hero.btnCv": "Скачать CV (PDF)",
@@ -86,6 +111,28 @@
       "el.3d": "Требовательность к иерархии HUD, арт-направлению, трейлерам и проверке на реальных мобильных экранах.",
       "el.4t": "Команды и срезы",
       "el.4d": "1-on-1 культура, защита от выгорания, Scrum с нуля, AI/LLM пайплайны (-30% времени) и быстрые MVP.",
+      "games.note": "НАЖМИТЕ НА КАРТОЧКУ ДЛЯ ДЕТАЛЕЙ И СКРИНШОТОВ",
+      "pf.all": "Все проекты (10+)",
+      "pf.mobile": "Мобильные (8)",
+      "pf.vr": "VR-шутеры (2)",
+      "pf.client": "Заказные проекты",
+      "mp.genre": "Panoramik Games - Тактическая карточная RPG",
+      "mp.desc": "Пошаговая стратегия и бои на сетке. Проектировал способности героев, боевую математику, воронки FTUE и баланс экономики.",
+      "abc.genre": "Panoramik Games - Автобатлер RPG",
+      "abc.desc": "Динамичный автобатлер с синергиями героев, способностями, прокачкой экипировки и балансом PvP-матчей.",
+      "cl.genre": "ITICGames / UCA - Тактическая головоломка",
+      "cl.desc": "Управление светофорами и трафиком на перекрестках с балансом потоков машин и нарастающей сложности уровней.",
+      "sl.genre": "ITICGames / UCA - Приключенческий экшен",
+      "sl.desc": "Сюжетная мобильная игра о путешествии четырех героев сквозь эпохи. Руководил продакшном в составе портфеля UCA.",
+      "bo.genre": "ITICGames / UCA - Градостроительный сим",
+      "bo.desc": "Симулятор города и финансовой грамотности: управление бюджетом, инфраструктурой, налогами и балансом показателей.",
+      "kn.genre": "Another World VR - Тактический шутер",
+      "kn.desc": "Мультиплеерный Free-Roam VR-шутер. Работал над боевой системой, балансом оружия, темпом матчей и плейтестами.",
+      "sh.genre": "Another World VR - Арена-шутер",
+      "sh.desc": "Быстрый Free-Roam PvP/PvE VR-шутер на портальных аренах. Проектировал левел-флоу, читаемость боя и живые плейтесты.",
+      "clt.title": "Заказные и клиентские проекты",
+      "clt.sub": "Контрактный GameDev, VR и IT-деливери",
+      "clt.desc": "Реализация заказных игр и интерактивных продуктов по B2B-контрактам и NDA: от вертикального среза VR-боевки в VR Satobato до прототипов, GDD/экономики и постановки команд под ключ.",
       "ma2.genre": "Тактический мех-автобатлер",
       "ma2.desc": "Инвентарь 7x5, баланс энергии и нагрева, 15-боевые экспедиции и гибридная монетизация IAA/IAP.",
       "kh.genre": "Рогалик-декбилдер",
@@ -94,6 +141,7 @@
       "oz.desc": "Мердж героев 5x7, выбор баффов между волнами и баланс нарастающей сложности кампании.",
       "games.view": "Подробнее",
       "games.demo": "Веб-демо",
+      "games.site": "Страница игры",
       "tbl.role": "Роль и студия",
       "tbl.date": "Период",
       "tbl.scope": "Зона ответственности",
@@ -181,6 +229,111 @@
   ];
 
   const games = {
+    mightyparty: {
+      tag: "GOOGLE PLAY // PANORAMIK GAMES",
+      title: "Mighty Party",
+      genre: { en: "Tactical Turn-Based Card RPG", ru: "Тактическая карточная RPG" },
+      loop: {
+        en: "Draft squad of heroes -> Tactical grid placement & ability combos -> Real-time PvP -> Evolve & upgrade economy.",
+        ru: "Сбор отряда героев -> Тактическая расстановка на сетке и комбо способностей -> PvP-бои -> Прокачка и эволюция."
+      },
+      bullets: {
+        en: ["Designed hero abilities, combat formulas, and balance economy.", "Analyzed FTUE funnels and improved D1/D7 retention in playtests.", "Collaborated daily with Engineering, Art, and QA on live features."],
+        ru: ["Проектировал способности героев, боевые формулы и экономику баланса.", "Анализировал воронки FTUE и обеспечил рост удержания D1/D7 на тестах.", "Работал в плотной связке с Dev, Art и QA над живыми фичами."]
+      },
+      images: ["assets/games/mightyparty_shot1.webp", "assets/games/mightyparty_shot2.webp", "assets/games/mightyparty_shot3.webp"],
+      links: [{ label: { en: "Google Play", ru: "Google Play" }, url: "https://play.google.com/store/apps/details?id=com.panoramik.mightyparty", primary: true }]
+    },
+    autobrawl: {
+      tag: "GOOGLE PLAY // PANORAMIK GAMES",
+      title: "Auto Brawl Chess",
+      genre: { en: "Auto-Battler & Strategy RPG", ru: "Автобатлер и стратегическая RPG" },
+      loop: {
+        en: "Draft & merge heroes -> Trigger faction synergies -> Auto-battle rounds -> Upgrade gear & climb leagues.",
+        ru: "Драфт и слияние героев -> Активация синергий фракций -> Раунды автобоя -> Прокачка экипировки и лиги."
+      },
+      bullets: {
+        en: ["Worked on auto-battler hero abilities, combat math, and synergy balance.", "Tuned match pacing and progression economy for short mobile sessions."],
+        ru: ["Работал над способностями героев, боевой математикой и балансом синергий.", "Настраивал темп матчей и экономику прогрессии под короткие мобильные сессии."]
+      },
+      images: ["assets/games/autobrawl_shot1.webp", "assets/games/autobrawl_shot2.webp", "assets/games/autobrawl_shot3.webp"],
+      links: [{ label: { en: "Google Play", ru: "Google Play" }, url: "https://play.google.com/store/apps/details?id=com.panoramik.autochess", primary: true }]
+    },
+    crosslight: {
+      tag: "GOOGLE PLAY // ITICGAMES & UCA",
+      title: "Crosslight",
+      genre: { en: "Tactical Traffic Puzzle", ru: "Тактическая головоломка" },
+      loop: {
+        en: "Control intersection signals -> Balance queue patience -> Avoid collisions -> Unlock denser city districts.",
+        ru: "Управление светофорами -> Контроль терпения водителей -> Предотвращение пробок и ДТП -> Новые городские районы."
+      },
+      bullets: {
+        en: ["Directed cross-functional Scrum delivery across dev, art, and QA.", "Prioritized roadmap via RICE scoring and verified level difficulty balance."],
+        ru: ["Руководил кросс-функциональной разработкой по Scrum (Dev, Art, QA).", "Вел бэклог по RICE и контролировал баланс сложности уровней."]
+      },
+      images: ["assets/games/crosslight_shot1.webp", "assets/games/crosslight_shot2.webp", "assets/games/crosslight_shot3.webp"],
+      links: [{ label: { en: "Google Play", ru: "Google Play" }, url: "https://play.google.com/store/apps/details?id=com.ITICGames.Crosslight", primary: true }]
+    },
+    sehrlandiya: {
+      tag: "GOOGLE PLAY // ITICGAMES & UCA",
+      title: "Sehrlandiya",
+      genre: { en: "Story Adventure / Action", ru: "Сюжетное приключение и экшен" },
+      loop: {
+        en: "Explore era levels -> Solve challenges & defeat enemies -> Recover time-machine fragments -> Advance narrative.",
+        ru: "Исследование уровней разных эпох -> Преодоление препятствий и боев -> Сбор частей машины времени -> Развитие сюжета."
+      },
+      bullets: {
+        en: ["Managed full multi-team production pipeline and milestone DoD gates.", "Aligned narrative, art, and gameplay delivery to Google Play release."],
+        ru: ["Управлял полным циклом производства и приемкой майлстоунов по DoD.", "Синхронизировал арт, нарратив и разработку до релиза в Google Play."]
+      },
+      images: ["assets/games/sehrlandiya_shot1.webp", "assets/games/sehrlandiya_shot2.webp", "assets/games/sehrlandiya_shot3.webp"],
+      links: [{ label: { en: "Google Play", ru: "Google Play" }, url: "https://play.google.com/store/apps/details?id=com.ITICGame.Sehirlandiya", primary: true }]
+    },
+    boyota: {
+      tag: "GOOGLE PLAY // ITICGAMES & UCA",
+      title: "BoyOta",
+      genre: { en: "City-Builder & Financial Sim", ru: "Градостроительный и финансовый симулятор" },
+      loop: {
+        en: "Build housing & businesses -> Manage taxes & utilities -> Balance ecology & happiness -> Grow sustainable city.",
+        ru: "Строительство жилья и бизнесов -> Управление налогами и бюджетом -> Баланс экологии и счастья -> Рост города."
+      },
+      bullets: {
+        en: ["Oversaw economy simulation delivery and Scrum sprints within UCA portfolio.", "Ensured clean mobile UI readability and stable release quality."],
+        ru: ["Курировал разработку экономической модели и спринты в портфеле UCA.", "Контролировал читаемость мобильного UI и качество финальной сборки."]
+      },
+      images: ["assets/games/boyota_shot1.webp", "assets/games/boyota_shot2.webp", "assets/games/boyota_shot3.webp"],
+      links: [{ label: { en: "Google Play", ru: "Google Play" }, url: "https://play.google.com/store/apps/details?id=com.ITICGames.BoyOta", primary: true }]
+    },
+    kernel: {
+      tag: "VR ARENA // ANOTHER WORLD",
+      title: "Kernel: Confrontation",
+      genre: { en: "Free-Roam Tactical VR Shooter", ru: "Тактический Free-Roam VR-шутер" },
+      loop: {
+        en: "Physical squad movement -> Tactical sightlines & cover -> Arcade/Hardcore reload gunplay -> Round victory.",
+        ru: "Физическое перемещение по арене -> Тактический контроль позиций -> Реалистичная стрельба и перезарядка -> Победа в раунде."
+      },
+      bullets: {
+        en: ["Designed combat pacing, weapon balance, and tactical arena layouts.", "Ran live arena playtests with real players and iterated gunplay feel."],
+        ru: ["Проектировал темп боя, баланс оружия и тактические схемы арен.", "Проводил живые плейтесты на арене с игроками и дорабатывал ощущения от стрельбы."]
+      },
+      images: ["assets/games/kernel_feat.webp"],
+      links: [{ label: { en: "Official Page", ru: "Страница игры" }, url: "https://anotherworldbc.ca/kernel", primary: true }]
+    },
+    shmooter: {
+      tag: "VR ARENA // ANOTHER WORLD",
+      title: "Shmooter",
+      genre: { en: "Free-Roam Multiplayer VR Shooter", ru: "Мультиплеерный Free-Roam VR-шутер" },
+      loop: {
+        en: "Traverse portal zones -> Pick up shields & power-ups -> Fast PvP/PvE firefights -> High-energy arena rounds.",
+        ru: "Перемещение через порталы -> Подбор щитов и бонусов -> Динамичные PvP/PvE перестрелки -> Быстрые раунды."
+      },
+      bullets: {
+        en: ["Designed arena flow, portal sightlines, and enemy AI / wave pacing.", "Balanced casual accessibility for first-time VR arena guests."],
+        ru: ["Проектировал геометрию арен, порталы, поведение AI и темп волн.", "Балансировал порог входа для новых гостей VR-арен."]
+      },
+      images: ["assets/games/shmooter_feat.webp"],
+      links: [{ label: { en: "Official Page", ru: "Страница игры" }, url: "https://anotherworldbc.ca/shmooter", primary: true }]
+    },
     ma2: {
       tag: "GOOGLE PLAY // MECH AUTO-BATTLER",
       title: "Modular Arena 2",
@@ -364,11 +517,26 @@
     document.body.style.overflow = "";
   }
 
+  document.querySelectorAll(".p-filter").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      const cat = btn.dataset.pcat;
+      document.querySelectorAll(".p-filter").forEach((b) => {
+        const active = b === btn;
+        b.classList.toggle("is-active", active);
+        b.classList.toggle("neu-btn-teal", active);
+        b.classList.toggle("neu-btn-sand", !active);
+      });
+      document.querySelectorAll("#gamesCards .g-card").forEach((card) => {
+        card.classList.toggle("is-hidden", cat !== "all" && card.dataset.pcat !== cat);
+      });
+    });
+  });
+
   document.querySelectorAll(".open-modal").forEach((btn) => btn.addEventListener("click", (e) => {
     e.stopPropagation();
     openModal(btn.dataset.game);
   }));
-  document.querySelectorAll(".g-card").forEach((card) => card.addEventListener("click", (e) => {
+  document.querySelectorAll(".g-card[data-game]").forEach((card) => card.addEventListener("click", (e) => {
     if (e.target.closest("a, button")) return;
     openModal(card.dataset.game);
   }));

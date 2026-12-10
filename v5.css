@@ -198,14 +198,24 @@ body { line-height: 1.5; overflow-x: hidden; padding-bottom: 78px; }
 .el-card h3 { font-size: 16px; margin: 6px 0; }
 .el-card p { font-size: 13px; color: var(--muted); }
 
-/* Game Cards */
+/* Game Cards & Project Filters */
+.proj-filter-bar { display: flex; flex-wrap: wrap; gap: 10px; }
 .games-cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
 .g-card { padding: 16px; display: flex; flex-direction: column; gap: 12px; cursor: pointer; transition: transform 0.2s; }
+.g-card.is-hidden { display: none; }
 .g-card:hover { transform: translateY(-4px); }
-.g-thumb { aspect-ratio: 16 / 9; border-radius: 12px; overflow: hidden; border: 1px solid var(--border); }
-.g-thumb img { width: 100%; height: 100%; object-fit: cover; }
+.g-thumb { aspect-ratio: 16 / 9; border-radius: 12px; overflow: hidden; border: 1px solid var(--border); background: #ded7c4; }
+.g-thumb img { width: 100%; height: 100%; object-fit: cover; object-position: center 22%; }
 .g-meta { display: flex; align-items: center; gap: 10px; }
-.g-meta img { border-radius: 10px; box-shadow: var(--sh-btn); }
+.g-meta img { border-radius: 10px; box-shadow: var(--sh-btn); object-fit: cover; }
+.vr-chip {
+  width: 42px; height: 42px; border-radius: 10px; background: var(--teal); color: #fff;
+  font-family: var(--font-mono); font-size: 12px; font-weight: 700; display: grid; place-items: center;
+  flex-shrink: 0; box-shadow: var(--sh-btn-teal);
+}
+.chip-client { background: var(--text); }
+.g-card-client { cursor: default; grid-column: span 2; justify-content: space-between; }
+.client-tags { display: flex; flex-wrap: wrap; gap: 8px; }
 .g-meta h3 { font-size: 16.5px; line-height: 1.2; }
 .g-meta span { font-size: 12px; color: var(--teal); font-weight: 600; }
 .g-card p { font-size: 13px; color: var(--muted); flex: 1; }
@@ -301,6 +311,7 @@ body { line-height: 1.5; overflow-x: hidden; padding-bottom: 78px; }
 
 @media (max-width: 980px) {
   .hero-grid, .elevation-cards, .games-cards, .contact-grid, .modal-cols { grid-template-columns: 1fr; }
+  .g-card-client { grid-column: auto; }
   .table-head { display: none; }
   .table-row { grid-template-columns: 1fr; gap: 6px; }
   .neu-tabs { display: none; }

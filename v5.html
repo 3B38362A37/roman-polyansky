@@ -49,7 +49,7 @@
           <div class="hero-badges">
             <span class="teal-badge" data-i18n="hero.badge1">10 YRS GAMEDEV &amp; IT</span>
             <span class="teal-badge badge-soft" data-i18n="hero.badge2">TEAM LEAD (24 PPL)</span>
-            <span class="teal-badge badge-soft">3 LIVE GOOGLE PLAY</span>
+            <span class="teal-badge badge-soft" data-i18n="hero.badge3">8 GOOGLE PLAY + 2 VR</span>
           </div>
 
           <h1>
@@ -173,12 +173,99 @@
     <!-- SECTION 03: DATA DISPLAY (GAMES & CASE CARDS) -->
     <section class="neu-section" id="games">
       <div class="sec-rule">
-        <span class="sec-kicker">03 // DATA DISPLAY - SHIPPED GAMES</span>
-        <span class="sec-note">GOOGLE PLAY &amp; PLAYABLE DEMOS</span>
+        <span class="sec-kicker">03 // SHIPPED TITLES, VR SHOOTERS &amp; CLIENT WORK</span>
+        <span class="sec-note" data-i18n="games.note">CLICK ANY CARD FOR DETAILS &amp; SCREENSHOTS</span>
       </div>
 
-      <div class="games-cards">
-        <article class="neu-surface neu-raised g-card" data-game="ma2" tabindex="0">
+      <div class="proj-filter-bar" role="tablist" aria-label="Filter projects">
+        <button type="button" class="neu-btn neu-btn-teal btn-sm p-filter is-active" data-pcat="all" data-i18n="pf.all">All Projects (10+)</button>
+        <button type="button" class="neu-btn neu-btn-sand btn-sm p-filter" data-pcat="mobile" data-i18n="pf.mobile">Mobile &amp; Strategy (8)</button>
+        <button type="button" class="neu-btn neu-btn-sand btn-sm p-filter" data-pcat="vr" data-i18n="pf.vr">VR Shooters (2)</button>
+        <button type="button" class="neu-btn neu-btn-sand btn-sm p-filter" data-pcat="client" data-i18n="pf.client">Custom &amp; Client</button>
+      </div>
+
+      <div class="games-cards" id="gamesCards">
+        <article class="neu-surface neu-raised g-card" data-game="mightyparty" data-pcat="mobile" tabindex="0">
+          <div class="g-thumb"><img src="assets/games/mightyparty_shot1.webp" alt="Mighty Party" loading="lazy"></div>
+          <div class="g-meta">
+            <img src="assets/games/mightyparty_icon.png" alt="Mighty Party icon" width="42" height="42">
+            <div>
+              <h3>Mighty Party</h3>
+              <span data-i18n="mp.genre">Panoramik Games - Tactical Card RPG</span>
+            </div>
+          </div>
+          <p data-i18n="mp.desc">Turn-based grid strategy &amp; RPG hero battles. Worked on hero abilities, combat formulas, FTUE funnels, and balance economy.</p>
+          <div class="g-actions">
+            <button type="button" class="neu-btn neu-btn-teal btn-sm open-modal" data-game="mightyparty" data-i18n="games.view">View More</button>
+            <a href="https://play.google.com/store/apps/details?id=com.panoramik.mightyparty" target="_blank" rel="noopener noreferrer" class="neu-btn neu-btn-sand btn-sm" onclick="event.stopPropagation()">Google Play</a>
+          </div>
+        </article>
+
+        <article class="neu-surface neu-raised g-card" data-game="autobrawl" data-pcat="mobile" tabindex="0">
+          <div class="g-thumb"><img src="assets/games/autobrawl_shot1.webp" alt="Auto Brawl Chess" loading="lazy"></div>
+          <div class="g-meta">
+            <img src="assets/games/autobrawl_icon.png" alt="Auto Brawl Chess icon" width="42" height="42">
+            <div>
+              <h3>Auto Brawl Chess</h3>
+              <span data-i18n="abc.genre">Panoramik Games - Auto-Battler RPG</span>
+            </div>
+          </div>
+          <p data-i18n="abc.desc">Fast-paced auto-chess battles with hero synergies, abilities, equipment progression, and competitive PvP balancing.</p>
+          <div class="g-actions">
+            <button type="button" class="neu-btn neu-btn-teal btn-sm open-modal" data-game="autobrawl" data-i18n="games.view">View More</button>
+            <a href="https://play.google.com/store/apps/details?id=com.panoramik.autochess" target="_blank" rel="noopener noreferrer" class="neu-btn neu-btn-sand btn-sm" onclick="event.stopPropagation()">Google Play</a>
+          </div>
+        </article>
+
+        <article class="neu-surface neu-raised g-card" data-game="crosslight" data-pcat="mobile" tabindex="0">
+          <div class="g-thumb"><img src="assets/games/crosslight_shot1.webp" alt="Crosslight" loading="lazy"></div>
+          <div class="g-meta">
+            <img src="assets/games/crosslight_icon.png" alt="Crosslight icon" width="42" height="42">
+            <div>
+              <h3>Crosslight</h3>
+              <span data-i18n="cl.genre">ITICGames / UCA - Tactical Puzzle</span>
+            </div>
+          </div>
+          <p data-i18n="cl.desc">Tactical city intersection &amp; traffic light management puzzle balancing car flow, speed curves, and escalating level pressure.</p>
+          <div class="g-actions">
+            <button type="button" class="neu-btn neu-btn-teal btn-sm open-modal" data-game="crosslight" data-i18n="games.view">View More</button>
+            <a href="https://play.google.com/store/apps/details?id=com.ITICGames.Crosslight" target="_blank" rel="noopener noreferrer" class="neu-btn neu-btn-sand btn-sm" onclick="event.stopPropagation()">Google Play</a>
+          </div>
+        </article>
+
+        <article class="neu-surface neu-raised g-card" data-game="sehrlandiya" data-pcat="mobile" tabindex="0">
+          <div class="g-thumb"><img src="assets/games/sehrlandiya_shot1.webp" alt="Sehrlandiya" loading="lazy"></div>
+          <div class="g-meta">
+            <img src="assets/games/sehrlandiya_icon.png" alt="Sehrlandiya icon" width="42" height="42">
+            <div>
+              <h3>Sehrlandiya</h3>
+              <span data-i18n="sl.genre">ITICGames / UCA - Adventure Action</span>
+            </div>
+          </div>
+          <p data-i18n="sl.desc">Story-driven adventure across eras where four heroes recover a stolen time machine. Directed multi-team mobile production.</p>
+          <div class="g-actions">
+            <button type="button" class="neu-btn neu-btn-teal btn-sm open-modal" data-game="sehrlandiya" data-i18n="games.view">View More</button>
+            <a href="https://play.google.com/store/apps/details?id=com.ITICGame.Sehirlandiya" target="_blank" rel="noopener noreferrer" class="neu-btn neu-btn-sand btn-sm" onclick="event.stopPropagation()">Google Play</a>
+          </div>
+        </article>
+
+        <article class="neu-surface neu-raised g-card" data-game="boyota" data-pcat="mobile" tabindex="0">
+          <div class="g-thumb"><img src="assets/games/boyota_shot1.webp" alt="BoyOta" loading="lazy"></div>
+          <div class="g-meta">
+            <img src="assets/games/boyota_icon.png" alt="BoyOta icon" width="42" height="42">
+            <div>
+              <h3>BoyOta</h3>
+              <span data-i18n="bo.genre">ITICGames / UCA - City Economy Sim</span>
+            </div>
+          </div>
+          <p data-i18n="bo.desc">City-builder &amp; financial literacy simulation: manage budgets, infrastructure, taxes, ecology, and citizen happiness.</p>
+          <div class="g-actions">
+            <button type="button" class="neu-btn neu-btn-teal btn-sm open-modal" data-game="boyota" data-i18n="games.view">View More</button>
+            <a href="https://play.google.com/store/apps/details?id=com.ITICGames.BoyOta" target="_blank" rel="noopener noreferrer" class="neu-btn neu-btn-sand btn-sm" onclick="event.stopPropagation()">Google Play</a>
+          </div>
+        </article>
+
+        <article class="neu-surface neu-raised g-card" data-game="ma2" data-pcat="mobile" tabindex="0">
           <div class="g-thumb"><img src="assets/games/ma2_feat.webp" alt="Modular Arena 2" loading="lazy"></div>
           <div class="g-meta">
             <img src="assets/games/ma2_icon.webp" alt="Icon" width="42" height="42">
@@ -194,7 +281,7 @@
           </div>
         </article>
 
-        <article class="neu-surface neu-raised g-card" data-game="kh" tabindex="0">
+        <article class="neu-surface neu-raised g-card" data-game="kh" data-pcat="mobile" tabindex="0">
           <div class="g-thumb"><img src="assets/games/kh_feat.webp" alt="The Knight and the Hamster" loading="lazy"></div>
           <div class="g-meta">
             <img src="assets/games/kh_icon.webp" alt="Icon" width="42" height="42">
@@ -210,7 +297,7 @@
           </div>
         </article>
 
-        <article class="neu-surface neu-raised g-card" data-game="oz" tabindex="0">
+        <article class="neu-surface neu-raised g-card" data-game="oz" data-pcat="mobile" tabindex="0">
           <div class="g-thumb"><img src="assets/games/oz_feat.jpg" alt="Outpost Zero" loading="lazy"></div>
           <div class="g-meta">
             <img src="assets/games/oz_icon.png" alt="Icon" width="42" height="42">
@@ -223,6 +310,54 @@
           <div class="g-actions">
             <button type="button" class="neu-btn neu-btn-teal btn-sm open-modal" data-game="oz" data-i18n="games.view">View More</button>
             <a href="https://www.qaymaqgames.com/outpost-zero/play" target="_blank" rel="noopener noreferrer" class="neu-btn neu-btn-sand btn-sm" onclick="event.stopPropagation()" data-i18n="games.demo">Web Demo</a>
+          </div>
+        </article>
+
+        <article class="neu-surface neu-raised g-card" data-game="kernel" data-pcat="vr" tabindex="0">
+          <div class="g-thumb"><img src="assets/games/kernel_feat.webp" alt="Kernel: Confrontation VR" loading="lazy"></div>
+          <div class="g-meta">
+            <span class="vr-chip">VR</span>
+            <div>
+              <h3>Kernel: Confrontation</h3>
+              <span data-i18n="kn.genre">Another World VR - Tactical Shooter</span>
+            </div>
+          </div>
+          <p data-i18n="kn.desc">Free-roam multiplayer VR tactical shooter. Worked on arena combat flow, weapon feel, enemy/match pacing, and playtest tuning.</p>
+          <div class="g-actions">
+            <button type="button" class="neu-btn neu-btn-teal btn-sm open-modal" data-game="kernel" data-i18n="games.view">View More</button>
+            <a href="https://anotherworldbc.ca/kernel" target="_blank" rel="noopener noreferrer" class="neu-btn neu-btn-sand btn-sm" onclick="event.stopPropagation()" data-i18n="games.site">Official Page</a>
+          </div>
+        </article>
+
+        <article class="neu-surface neu-raised g-card" data-game="shmooter" data-pcat="vr" tabindex="0">
+          <div class="g-thumb"><img src="assets/games/shmooter_feat.webp" alt="Shmooter VR" loading="lazy"></div>
+          <div class="g-meta">
+            <span class="vr-chip">VR</span>
+            <div>
+              <h3>Shmooter</h3>
+              <span data-i18n="sh.genre">Another World VR - Arena Shooter</span>
+            </div>
+          </div>
+          <p data-i18n="sh.desc">Fast-paced free-roam PvP/PvE VR shooter across portal arenas. Designed arena level flow, combat readability, and live playtests.</p>
+          <div class="g-actions">
+            <button type="button" class="neu-btn neu-btn-teal btn-sm open-modal" data-game="shmooter" data-i18n="games.view">View More</button>
+            <a href="https://anotherworldbc.ca/shmooter" target="_blank" rel="noopener noreferrer" class="neu-btn neu-btn-sand btn-sm" onclick="event.stopPropagation()" data-i18n="games.site">Official Page</a>
+          </div>
+        </article>
+
+        <article class="neu-surface neu-raised g-card g-card-client" data-pcat="client">
+          <div class="g-meta">
+            <span class="vr-chip chip-client">B2B</span>
+            <div>
+              <h3 data-i18n="clt.title">Custom &amp; Client Projects</h3>
+              <span data-i18n="clt.sub">Contract GameDev, VR &amp; IT Delivery</span>
+            </div>
+          </div>
+          <p data-i18n="clt.desc">Delivered commissioned games and interactive software under NDA and B2B contracts - including the VR Satobato medieval knight combat Vertical Slice, turnkey mobile prototypes, GDD/economy architecture, and cross-functional team setup.</p>
+          <div class="client-tags">
+            <span class="teal-badge badge-soft">VR Vertical Slices</span>
+            <span class="teal-badge badge-soft">Mobile F2P Prototypes</span>
+            <span class="teal-badge badge-soft">Turnkey Docs &amp; Balance</span>
           </div>
         </article>
       </div>
