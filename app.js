@@ -1,393 +1,402 @@
 (() => {
   const i18n = {
     en: {
-      "nav.role": "GD / Product Lead",
-      "nav.games": "Games",
-      "nav.experience": "Track Record",
-      "nav.skills": "Loadout",
+      "nav.pillars": "Approach",
+      "nav.games": "Projects",
+      "nav.exp": "Experience",
       "nav.contact": "Contact",
-      "nav.cta": "Message me",
-      "hero.status": "Tashkent, UZ - Remote / Relocation - Open to Senior GD & PM roles",
-      "hero.greeting": "Roman Polyansky",
-      "hero.role": "Lead Game Designer & Product Manager",
-      "hero.desc": "I design core gameplay loops, F2P economies, retention systems, and take game concepts from rough prototypes to validated vertical slices and live Google Play releases.",
-      "hero.btnTg": "Telegram @P01000",
+      "nav.cv": "Download CV",
+      "hero.status": "Tashkent, UZ - On-site / Remote",
+      "hero.role": "Lead Game Designer & Senior Product / Project Manager",
+      "hero.lead": "10 years in Gamedev & IT. I combine hands-on systems & F2P economy design with disciplined documentation, high visual standards, and cross-functional team leadership (up to 24 specialists) to ship playable, profitable products.",
+      "hero.btnCv": "Download CV (PDF)",
       "hero.btnEmail": "Copy Email",
-      "stat.exp": "Years in Game Design & Product",
-      "stat.shipped": "Live Titles on Google Play",
-      "stat.team": "Max Team Led (5 Projects)",
-      "stat.ai": "Prototyping Time via AI",
+      "donut.label": "PROFILE SPLIT",
+      "donut.gdShort": "Game Design",
+      "donut.gd": "45% Game Design & Economy",
+      "donut.pm": "35% Team & Product Lead",
+      "donut.it": "20% IT, Docs & AI Systems",
+      "dial.label": "WORK ETHIC DIAL",
+      "p.0": "01 Ownership",
+      "p.1": "02 Documents",
+      "p.2": "03 Visuals",
+      "p.3": "04 Teams & Goals",
+      "bars.label": "TRACK RECORD KPI",
+      "bar.yrs": "Years Exp",
+      "bar.team": "Team Led",
+      "bar.proj": "Parallel Games",
+      "bar.live": "Live G-Play",
+      "wave.label": "VERTICAL SLICE MINDSET",
+      "wave.title": "Fast Hypothesis -> Playable Build -> Live Scale",
+      "wave.desc": "Validate core fun and retention in browser/Unity prototypes before scaling production budgets.",
+      "orb.title": "Prototyping & Spec Cycle",
+      "orb.desc": "LLM & GenAI workflows integrated into docs, art pipelines, and rapid game validation.",
+      "how.title": "Ownership, Documents, Visuals & Team Execution",
+      "how.sub": "Built from real production habits across studios, IT Park residency, and multi-team delivery.",
+      "w.1t": "Personal Responsibility",
+      "w.1d": "End-to-end accountability for milestones, store compliance (D-U-N-S, Google Play), monetization SDKs, and final product quality - never passing the buck.",
+      "w.2t": "Structured Documentation",
+      "w.2d": "Detailed GDDs, technical specs, master project dossiers, DoR/DoD gates, release-package checklists, and clean Notion / Confluence / Jira knowledge bases.",
+      "w.3t": "Visual & UI Polish Bar",
+      "w.3d": "High sensitivity to UI hierarchy, visual readability, tactile micro-feedback, art direction, and store trailers/graphics tested across real aspect ratios.",
+      "w.4t": "Team Culture & Goals",
+      "w.4d": "Led up to 24 specialists across 4 teams: regular 1-on-1s, burnout prevention, Scrum from zero, RICE scoring, and focus on real testable product goals.",
       "games.title": "Games & Case Studies",
-      "games.sub": "Click any card to inspect screenshots, core loop architecture, and design decisions.",
-      "games.badgeLive": "Google Play",
-      "games.badgeDemo": "Google Play + Demo",
+      "games.sub": "Click any game card to inspect screenshots, core loops, and design decisions.",
       "games.inspect": "Inspect Design",
-      "games.playDemo": "Web Demo",
+      "games.demo": "Web Demo",
       "ma2.genre": "Tactical Mech Auto-Battler",
-      "ma2.desc": "Build cyberpunk-samurai mechs on a 7x5 inventory grid, manage energy and weapon synergies, and push through 15-battle expeditions.",
+      "ma2.desc": "7x5 spatial inventory combat, energy/heat limits, weapon synergies, 15-battle expeditions, and hybrid IAA/IAP monetization.",
       "kh.genre": "Roguelite Deckbuilder",
-      "kh.desc": "Card synergy auto-combat with active parry timing, companion buffs, and village rebuilding meta progression between runs.",
+      "kh.desc": "Card combo auto-combat with active parry timing, companion hamster buffs, and village rebuilding meta progression.",
       "oz.genre": "Tactical Squad Survival",
-      "oz.desc": "Deploy heroes on a 5x7 tactical grid, merge fighters between waves, draft combat buffs, and balance escalating enemy pressure.",
-      "case.vrPill": "Vertical Slice",
-      "case.vrTitle": "Medieval VR Knight Combat",
-      "case.vrDesc": "Owned product vision from raw concept to investor-ready vertical slice: physics melee loop, competitive rating system, and GenAI documentation pipeline (-30% prototyping time).",
-      "case.panoPill": "Live F2P Online",
-      "case.panoTitle": "Mobile F2P Combat & Balance",
-      "case.panoDesc": "End-to-end feature ownership for a live title with a million+ audience: designed hero abilities, rebalanced combat economy, and improved D1/D7 retention in playtests.",
-      "case.indiePill": "MVP & AI Combat",
-      "case.indieTitle": "Free-Roam VR & Top-Down Action",
-      "case.indieDesc": "Built playable combat prototypes (VR arena shooter and Hotline Miami style top-down action) with enemy AI state machines, progression tuning, and rapid playtest loops.",
-      "exp.title": "Experience & Leadership",
-      "exp.sub": "From hands-on combat math and F2P economy design to leading multi-team production.",
-      "exp.qaymaqRole": "Founder & Lead Game Designer / Producer",
-      "exp.qaymaq1": "Founded an IT Park Uzbekistan resident studio and shipped 3 mobile titles to Google Play with live web demos.",
-      "exp.qaymaq2": "Designed core loops, card/grid combat math, economy sinks, and hybrid monetization (IAA/IAP via LevelPlay & AdMob).",
-      "exp.ucaRole": "Senior Project / Product Manager",
-      "exp.uca1": "Managed a portfolio of 5 concurrent titles (2 cross-platform, 3 mobile) across 4 cross-functional teams (20-24 specialists).",
-      "exp.uca2": "Introduced Scrum from scratch, RICE backlog scoring, and clear DoD gates, accelerating milestone delivery.",
+      "oz.desc": "5x7 tactical unit merge defense, roguelite buff drafting between waves, and escalating campaign balance.",
+      "sub.vrTitle": "Medieval VR Knight Combat",
+      "sub.vrDesc": "Concept to investor-validated Vertical Slice: physics melee, ranked system, 1-on-1 culture, and AI pipeline (-30% prototyping time).",
+      "sub.panoTitle": "Mobile F2P Online (1M+ Audience)",
+      "sub.panoDesc": "Owned hero abilities, combat economy math, and FTUE funnel analysis - achieving measurable D1/D7 retention uplift in playtests.",
+      "sub.indieTitle": "Free-Roam VR & Top-Down Action",
+      "sub.indieDesc": "Shipped playable VR free-roam shooter MVP and a 3-level Hotline Miami inspired top-down vertical slice with enemy AI & playtest loops.",
+      "exp.title": "Experience Across Gamedev, IT & Management",
+      "exp.sub": "Every studio, team, and product pipeline - honest track record.",
+      "exp.qaymaqRole": "Founder, CEO & Lead Game Designer",
+      "exp.q1": "Built studio operations from zero: IT Park residency, Google Play Merchant (D-U-N-S), master dossiers, release-package standards, and LevelPlay/AdMob/InMobi pipelines.",
+      "exp.q2": "Designed core loops, combat math, F2P economy, and visual polish across 3 live Google Play games preceded by browser Vertical Slices.",
+      "exp.ucaRole": "Senior Product / Project Manager",
+      "exp.u1": "Led 4 cross-functional teams (20-24 specialists: Dev, 2D/3D Art, GD, QA) across 5 concurrent products (2 cross-platform, 3 mobile).",
+      "exp.u2": "Set up Scrum from zero (2-week sprints, Story Points, demos, retros, DoD), RICE backlog prioritization, and transparent Jira delivery.",
       "exp.vrRole": "Product / Project Manager",
-      "exp.vr1": "Delivered a validated VR knight combat vertical slice with physics combat and ranked progression on schedule.",
-      "exp.vr2": "Integrated LLM and generative AI tools into spec writing and concepting, cutting prototyping cycles by 30%.",
+      "exp.v1": "Led distributed teams from concept to investor-validated VR knight combat Vertical Slice, defending scope against feature creep.",
+      "exp.v2": "Built supportive team culture with regular 1-on-1s and integrated GenAI/LLM spec & art workflows (-30% prototyping time).",
       "exp.panoRole": "Game Designer (Feature Owner)",
-      "exp.pano1": "Designed hero abilities, combat formulas, and F2P economy balance for a live mobile online game.",
-      "exp.pano2": "Analyzed FTUE funnels and rebalanced combat pacing, driving measurable D1/D7 retention gains in closed tests.",
-      "exp.earlyRole": "Game Designer",
-      "exp.early1": "Shipped playable VR free-roam shooter MVP and a 3-level Hotline Miami style top-down vertical slice.",
-      "skills.title": "Core Capabilities",
-      "skills.gdTitle": "Game Design & Economy",
-      "skills.gdDesc": "Core & meta loops, combat & probability math, F2P monetization (IAP / IAA / rewards), retention & loyalty mechanics, GDDs, and UX wireframes.",
-      "skills.pmTitle": "Product & Production",
-      "skills.pmDesc": "Vertical slice mindset, Agile/Scrum setup, RICE/ICE prioritization, cross-functional leadership (Dev, Art, GD, QA), and predictable milestone delivery.",
-      "skills.aiTitle": "AI Pipelines & Tooling",
-      "skills.aiDesc": "Practical integration of LLMs, image/asset pipelines, and rapid browser/Unity prototyping to cut concept-to-playable time and automate docs.",
-      "contact.title": "Let's Build Something Playable",
-      "contact.desc": "Looking for a Senior Game Designer, Lead Game Designer, or Product Manager for F2P, iGaming, or cross-platform products? Reach out directly.",
+      "exp.p1": "Designed hero abilities, combat formulas, and F2P balance economy on a live mobile online game (1M+ audience) with Dev, Art, and QA.",
+      "exp.p2": "Analyzed FTUE funnels and rebalanced combat pacing, driving measurable D1/D7 retention growth in playtests.",
+      "exp.earlyRole": "Game Designer / Product Owner",
+      "exp.e1": "Delivered Free-Roam VR arena shooter MVP (combat, AI, CustDev playtests) and a 3-level Hotline Miami style top-down vertical slice (plus early prototyping since 2016).",
+      "contact.title": "Ready to Own Product, Design & Delivery",
+      "contact.desc": "Open to Lead / Senior Game Designer, Producer, or Product / Project Manager roles in Tashkent (on-site/hybrid) or remote international teams.",
+      "contact.dl": "Download CV (PDF)",
       "contact.phone": "Phone (UZ)",
       "modal.loop": "Core Loop",
-      "modal.role": "My Design & Product Focus"
+      "modal.focus": "Design, Visuals & Product Ownership"
     },
     ru: {
-      "nav.role": "GD / Product Lead",
-      "nav.games": "Игры",
-      "nav.experience": "Опыт",
-      "nav.skills": "Навыки",
+      "nav.pillars": "Подход",
+      "nav.games": "Проекты",
+      "nav.exp": "Опыт",
       "nav.contact": "Контакты",
-      "nav.cta": "Написать",
-      "hero.status": "Ташкент, УЗ - Удаленка / Релокация - Открыт к ролям Senior GD и PM",
-      "hero.greeting": "Роман Полянский",
-      "hero.role": "Lead Game Designer & Product Manager",
-      "hero.desc": "Проектирую кор-лупы, F2P-экономику, системы удержания (Retention) и довожу игровые идеи от быстрых прототипов до вертикальных срезов и релизов в Google Play.",
-      "hero.btnTg": "Telegram @P01000",
+      "nav.cv": "Скачать CV",
+      "hero.status": "Ташкент, УЗ - Офис / Удаленка",
+      "hero.role": "Lead Game Designer & Senior Product / Project Manager",
+      "hero.lead": "10 лет в геймдеве и IT. Совмещаю геймдизайн и F2P-экономику с системной документацией, высокой планкой к визуалу и управлением кросс-функциональными командами (до 24 человек).",
+      "hero.btnCv": "Скачать CV (PDF)",
       "hero.btnEmail": "Скопировать Email",
-      "stat.exp": "Лет в геймдизайне и продукте",
-      "stat.shipped": "Выпущенных игр в Google Play",
-      "stat.team": "Макс. команда (5 проектов)",
-      "stat.ai": "Ускорение прототипов через AI",
+      "donut.label": "БАЛАНС ПРОФИЛЯ",
+      "donut.gdShort": "Геймдизайн",
+      "donut.gd": "45% Геймдизайн и экономика",
+      "donut.pm": "35% Команды и продукт",
+      "donut.it": "20% IT, доки и AI-стек",
+      "dial.label": "РЕГУЛЯТОР ПОДХОДА",
+      "p.0": "01 Ответственность",
+      "p.1": "02 Документы",
+      "p.2": "03 Визуал",
+      "p.3": "04 Команда и цели",
+      "bars.label": "КЛЮЧЕВЫЕ ЦИФРЫ",
+      "bar.yrs": "Лет опыта",
+      "bar.team": "Команда",
+      "bar.proj": "Игр сразу",
+      "bar.live": "В Google Play",
+      "wave.label": "VERTICAL SLICE ПОДХОД",
+      "wave.title": "Гипотеза -> Играбельный билд -> Масштаб",
+      "wave.desc": "Сначала проверяем фан, читаемость и удержание в прототипе, затем идем в полный продакшн.",
+      "orb.title": "Ускорение прототипов и ТЗ",
+      "orb.desc": "Интеграция LLM и GenAI в документацию, арт-пайплайны и быструю проверку механик.",
+      "how.title": "Ответственность, документы, визуал и управление",
+      "how.sub": "Реальные стандарты работы: от мастер-досье и арт-дирекшна до сдачи релизов и 1-on-1.",
+      "w.1t": "Личная ответственность",
+      "w.1d": "Отвечаю за конечный результат: майлстоуны, верификация в сторах (D-U-N-S, Google Play), монетизация и качество продукта без перекладывания вины.",
+      "w.2t": "Системная документация",
+      "w.2d": "Четкие GDD, технические спеки, мастер-досье проектов, чеклисты DoR/DoD, стандарты релизных пакетов и базы знаний в Notion / Jira / Confluence.",
+      "w.3t": "Планка визуала и UX",
+      "w.3d": "Высокая требовательность к иерархии UI, читаемости экрана, тактильному фидбеку, арт-направлению, трейлерам и графике под реальные устройства.",
+      "w.4t": "Команды и цели",
+      "w.4d": "Руководил до 24 человек в 4 командах: регулярные 1-on-1, профилактика выгорания, Scrum с нуля, RICE и фокус на измеримых продуктовых целях.",
       "games.title": "Игры и кейсы",
       "games.sub": "Нажмите на любую карточку, чтобы посмотреть скриншоты, кор-луп и геймдизайн-решения.",
-      "games.badgeLive": "Google Play",
-      "games.badgeDemo": "Google Play + Демо",
       "games.inspect": "Разбор проекта",
-      "games.playDemo": "Веб-демо",
+      "games.demo": "Веб-демо",
       "ma2.genre": "Тактический мех-автобатлер",
-      "ma2.desc": "Сборка киберпанк-самурайских мехов в инвентарной сетке 7x5, баланс энергии, синергия модулей и экспедиции из 15 боев.",
+      "ma2.desc": "Инвентарь 7x5, баланс энергии и нагрева, синергии модулей, экспедиции на 15 боев и гибридная монетизация IAA/IAP.",
       "kh.genre": "Рогалик-декбилдер",
-      "kh.desc": "Карточный автобой с активным таймингом парирования, баффами питомца-хомяка и мета-восстановлением деревни между забегами.",
+      "kh.desc": "Карточный автобой с активным таймингом парирования, баффами питомца-хомяка и метой восстановления деревни.",
       "oz.genre": "Тактический сурвайвал отряда",
-      "oz.desc": "Расстановка героев на сетке 5x7, слияние бойцов между волнами, выбор боевых баффов и баланс нарастающей сложности.",
-      "case.vrPill": "Vertical Slice",
-      "case.vrTitle": "Рыцарский VR-экшен",
-      "case.vrDesc": "Провел проект от сырого концепта до вертикального среза для инвесторов: физическая боевая система, рейтинговая лига и GenAI-пайплайн (-30% времени на прототипы).",
-      "case.panoPill": "Live F2P Online",
-      "case.panoTitle": "Боевка и баланс мобильной F2P",
-      "case.panoDesc": "Полное владение фичами в онлайн-игре с миллионной аудиторией: способности героев, пересчет боевой математики и рост Retention D1/D7 на плейтестах.",
-      "case.indiePill": "MVP & AI-боевка",
-      "case.indieTitle": "Free-Roam VR и Top-Down экшен",
-      "case.indieDesc": "Собрал играбельные боевые прототипы (VR-шутер и топ-даун экшен в духе Hotline Miami) с AI противников, прогрессией и регулярными плейтестами.",
-      "exp.title": "Опыт и лидерство",
-      "exp.sub": "От боевой математики и баланса F2P-экономики до управления портфелем из 5 проектов.",
-      "exp.qaymaqRole": "Founder & Lead Game Designer / Producer",
-      "exp.qaymaq1": "Основал студию-резидента IT Park Uzbekistan и выпустил 3 мобильные игры в Google Play с браузерными демо-версиями.",
-      "exp.qaymaq2": "Спроектировал кор-лупы, математику боев, экономику и гибридную монетизацию (IAA/IAP через LevelPlay и AdMob).",
-      "exp.ucaRole": "Senior Project / Product Manager",
-      "exp.uca1": "Управлял портфелем из 5 параллельных проектов (2 кроссплатформы, 3 мобильных) в 4 кросс-функциональных командах (20-24 человека).",
-      "exp.uca2": "Внедрил Scrum с нуля, приоритизацию RICE и четкие DoD-критерии, ускорив сдачу релизных майлстоунов.",
+      "oz.desc": "Мердж героев на сетке 5x7, выбор боевых баффов между волнами и настройка кривой сложности кампании.",
+      "sub.vrTitle": "Рыцарский VR-экшен",
+      "sub.vrDesc": "От идеи до вертикального среза для инвесторов: физика боя, рейтинг, 1-on-1 культура и AI-пайплайн (-30% времени на прототипы).",
+      "sub.panoTitle": "Мобильная F2P онлайн-игра (1M+)",
+      "sub.panoDesc": "Способности героев, математика экономики и анализ воронок FTUE с измеримым ростом удержания D1/D7 на тестах.",
+      "sub.indieTitle": "Free-Roam VR и Top-Down экшен",
+      "sub.indieDesc": "Играбельный VR-шутер MVP и 3-уровневый топ-даун экшен в духе Hotline Miami с AI врагов и регулярными плейтестами.",
+      "exp.title": "Опыт в геймдеве, IT и управлении",
+      "exp.sub": "Все студии, команды и реальные задачи без приукрашивания.",
+      "exp.qaymaqRole": "Founder, CEO & Lead Game Designer",
+      "exp.q1": "Выстроил студию с нуля: резидентство IT Park, Google Play Merchant (D-U-N-S), мастер-досье, стандарты релизных пакетов и монетизацию LevelPlay/AdMob/InMobi.",
+      "exp.q2": "Спроектировал кор-лупы, математику боя, F2P-экономику и визуал 3 живых игр в Google Play после проверки на браузерных вертикальных срезах.",
+      "exp.ucaRole": "Senior Product / Project Manager",
+      "exp.u1": "Управлял 4 кросс-функциональными командами (20-24 человека: Dev, 2D/3D Art, GD, QA) на портфеле из 5 параллельных продуктов.",
+      "exp.u2": "Поставил Scrum с нуля (спринты, Story Points, демо, ретро, DoD), приоритизацию RICE и прозрачный трекинг в Jira.",
       "exp.vrRole": "Product / Project Manager",
-      "exp.vr1": "Довел VR-игру о рыцарских боях до валидированного вертикального среза с физикой боя и рейтинговой системой.",
-      "exp.vr2": "Интегрировал LLM и генеративные нейросети в документацию и концепт-арт, сократив цикл прототипирования на 30%.",
+      "exp.v1": "Провел распределенные команды от идеи до вертикального среза VR-боевки, жестко защищая скоуп от Feature Creep.",
+      "exp.v2": "Наладил 1-on-1 и открытую культуру, интегрировал LLM и GenAI в ТЗ и концепты (-30% цикла прототипирования).",
       "exp.panoRole": "Game Designer (Feature Owner)",
-      "exp.pano1": "Проектировал способности героев, формулы урона и экономику баланса для крупной мобильной онлайн-игры.",
-      "exp.pano2": "Анализировал воронки FTUE и переработал темп боев, что дало измеримый рост удержания D1/D7 на тестах.",
-      "exp.earlyRole": "Game Designer",
-      "exp.early1": "Довел до играбельных MVP/вертикальных срезов Free-Roam VR-шутер и топ-даун экшен на 3 уровня.",
-      "skills.title": "Ключевые компетенции",
-      "skills.gdTitle": "Геймдизайн и экономика",
-      "skills.gdDesc": "Кор-лупы и мета-системы, математика боя и вероятностей, монетизация (IAP / IAA / награды), ретеншн-механики, GDD и UX-прототипы.",
-      "skills.pmTitle": "Продукт и продакшн",
-      "skills.pmDesc": "Vertical Slice подход, постановка Agile/Scrum, приоритизация RICE/ICE, управление кросс-функциональными командами (до 24 чел) и контроль скоупа.",
-      "skills.aiTitle": "AI-пайплайны и стек",
-      "skills.aiDesc": "Практическое внедрение LLM и генеративных инструментов для ускорения ТЗ, арта и быстрого прототипирования в браузере и Unity.",
-      "contact.title": "Давайте сделаем сильный продукт",
-      "contact.desc": "Нужен Senior / Lead Game Designer или Product Manager для F2P, iGaming или кроссплатформенного проекта? Напишите напрямую.",
+      "exp.p1": "Проектировал способности, формулы урона и экономику баланса в мобильной онлайн-игре (1M+ аудитория) в связке с Dev, Art и QA.",
+      "exp.p2": "Анализировал воронки FTUE и пересобирал боевой баланс, обеспечив измеримый рост удержания D1/D7 на тестах.",
+      "exp.earlyRole": "Game Designer / Product Owner",
+      "exp.e1": "Сделал играбельный Free-Roam VR-шутер MVP (боевка, AI, CustDev-плейтесты) и 3-уровневый топ-даун экшен (плюс раннее прототипирование с 2016).",
+      "contact.title": "Готов взять на себя продукт, геймдизайн и деливери",
+      "contact.desc": "Рассматриваю роли Lead / Senior Game Designer, Producer или Product / Project Manager в Ташкенте (офис/гибрид) или удаленно.",
+      "contact.dl": "Скачать CV (PDF)",
       "contact.phone": "Телефон (УЗ)",
       "modal.loop": "Основной игровой цикл (Core Loop)",
-      "modal.role": "Фокус в геймдизайне и продукте"
+      "modal.focus": "Геймдизайн, визуал и ответственность"
     }
   };
 
-  const gamesData = {
+  const donutData = {
+    gd: { val: "45%", cap: { en: "Game Design", ru: "Геймдизайн" } },
+    pm: { val: "35%", cap: { en: "Team & Product", ru: "Команда и PM" } },
+    it: { val: "20%", cap: { en: "IT, Docs & AI", ru: "IT, доки и AI" } }
+  };
+
+  const pillarsData = [
+    {
+      num: "01",
+      deg: 0,
+      step: { en: "PILLAR 01 / 04", ru: "СТОЛП 01 / 04" },
+      title: { en: "Extreme Ownership", ru: "Личная ответственность" },
+      desc: {
+        en: "Full personal accountability from concept to store release. High output, zero excuses, measurable results.",
+        ru: "Полная личная ответственность за продукт: от концепта до сторов и метрик. Высокий темп работы и доведение до конца."
+      }
+    },
+    {
+      num: "02",
+      deg: 90,
+      step: { en: "PILLAR 02 / 04", ru: "СТОЛП 02 / 04" },
+      title: { en: "Documents & Systems", ru: "Документы и стандарты" },
+      desc: {
+        en: "Master dossiers, clear GDDs, DoR/DoD gates, release-package standards, and structured knowledge bases.",
+        ru: "Мастер-досье проектов, внятные GDD, критерии DoR/DoD, единый стандарт релизных пакетов и порядок в Notion/Jira."
+      }
+    },
+    {
+      num: "03",
+      deg: 180,
+      step: { en: "PILLAR 03 / 04", ru: "СТОЛП 03 / 04" },
+      title: { en: "Visual & UX Bar", ru: "Визуал и полиш UI" },
+      desc: {
+        en: "Sharp UI hierarchy, readable HUDs, custom art pipelines, trailers, and multi-device verification before ship.",
+        ru: "Четкая иерархия UI, читаемый геймплей, контроль арт-направления, трейлеры и проверка на реальных экранах."
+      }
+    },
+    {
+      num: "04",
+      deg: 270,
+      step: { en: "PILLAR 04 / 04", ru: "СТОЛП 04 / 04" },
+      title: { en: "Teams & Clear Goals", ru: "Команды и цели" },
+      desc: {
+        en: "Led up to 24 specialists across 5 projects with 1-on-1s, burnout prevention, Scrum/RICE, and Vertical Slice focus.",
+        ru: "Опыт руководства до 24 человек на 5 проектах: 1-on-1, защита от выгорания, Scrum/RICE и фокус на бизнес-целях."
+      }
+    }
+  ];
+
+  const games = {
     ma2: {
       tag: "GOOGLE PLAY // MECH AUTO-BATTLER",
       title: "Modular Arena 2",
       genre: { en: "Tactical Mech Auto-Battler", ru: "Тактический мех-автобатлер" },
       loop: {
-        en: "Assemble mech on 7x5 grid -> Balance energy, cooling & module synergy -> Auto-battle -> Loot & merge parts -> Push 15-battle expedition.",
-        ru: "Сборка меха в сетке 7x5 -> Баланс энергии, охлаждения и синергии модулей -> Автобой -> Апгрейд и слияние деталей -> Экспедиция из 15 боев."
+        en: "Assemble mech on 7x5 grid -> Balance energy & weapon synergy -> Auto-battle -> Loot & merge -> 15-battle expedition.",
+        ru: "Сборка меха в сетке 7x5 -> Баланс энергии и синергий -> Автобой -> Апгрейд деталей -> Экспедиция из 15 боев."
       },
       bullets: {
         en: [
-          "Designed spatial inventory combat math (7x5 grid, heat, energy limits, adjacency buffs).",
-          "Built 15-battle expedition progression, 7 mech archetypes, and part wear/upgrade economy.",
-          "Integrated hybrid monetization (rewarded ads & IAP packs) and telemetry tracking."
+          "Designed 7x5 spatial inventory combat math, heat/energy trade-offs, and 7 mech archetypes.",
+          "Owned full visual & UI pipeline, trailer graphics, Google Play release package, and LevelPlay/AdMob setup.",
+          "Authored structured master dossier and balanced 15-battle expedition economy."
         ],
         ru: [
-          "Спроектировал математику пространственного инвентаря (сетка 7x5, перегрев, лимит энергии, баффы соседства).",
-          "Выстроил прогрессию экспедиций на 15 боев, 7 мехов и экономику улучшений.",
-          "Настроил гибридную монетизацию (Rewarded Ads и IAP) и продуктовую аналитику."
+          "Спроектировал математику инвентаря 7x5, баланс энергии/нагрева и 7 архетипов мехов.",
+          "Полностью вел визуал, UI, графику магазина, релизный пакет и интеграцию LevelPlay/AdMob.",
+          "Оформил мастер-досье проекта и сбалансировал экономику 15-боевых экспедиций."
         ]
       },
-      images: [
-        "assets/games/ma2_en_01.webp",
-        "assets/games/ma2_en_02.webp",
-        "assets/games/ma2_en_06.webp"
-      ],
+      images: ["assets/games/ma2_en_01.webp", "assets/games/ma2_en_02.webp", "assets/games/ma2_en_06.webp"],
       links: [
-        { label: { en: "Open on Google Play", ru: "Открыть в Google Play" }, url: "https://play.google.com/store/apps/details?id=com.qaymaqgames.modulararena2", primary: true },
+        { label: { en: "Open Google Play", ru: "Открыть в Google Play" }, url: "https://play.google.com/store/apps/details?id=com.qaymaqgames.modulararena2", primary: true },
         { label: { en: "Game Page", ru: "Страница игры" }, url: "https://www.qaymaqgames.com/modular-arena-2", primary: false }
       ]
     },
     kh: {
-      tag: "GOOGLE PLAY + DEMO // ROGUELITE DECKBUILDER",
+      tag: "GOOGLE PLAY + WEB DEMO // DECKBUILDER",
       title: "The Knight and the Hamster",
-      genre: { en: "Action Roguelite Deckbuilder", ru: "Экшен-рогалик с выбором карточек" },
+      genre: { en: "Action Roguelite Deckbuilder", ru: "Экшен-рогалик декбилдер" },
       loop: {
-        en: "Auto-combat + timed block/parry -> Draft synergy cards -> Defeat boss every 5 waves -> Return to village -> Upgrade hero, hamster & buildings.",
-        ru: "Автобой с активным парированием -> Выбор синергии карточек -> Босс каждые 5 волн -> Возврат в деревню -> Прокачка героя, хомяка и зданий."
+        en: "Auto-combat + timed parry -> Draft synergy cards -> Boss every 5 waves -> Rebuild village -> Upgrade hero & hamster.",
+        ru: "Автобой + тайминг парирования -> Драфт синергий -> Босс каждые 5 волн -> Восстановление деревни -> Прокачка героя."
       },
       bullets: {
         en: [
-          "Combined hands-off auto-battle pacing with active timed parry skill expression.",
-          "Balanced roguelite card pool synergies and seasonal boss difficulty spikes.",
-          "Designed village restoration meta-loop to drive long-term D7/D30 retention."
+          "Blended auto-combat pacing with active timed parry skill checks and card synergies.",
+          "Designed village rebuilding meta loop and seasonal boss curve for D7/D30 retention.",
+          "Shipped to Google Play alongside an interactive web demo."
         ],
         ru: [
-          "Объединил темп автобатлера с активной механикой таймингового блока/парирования.",
-          "Сбалансировал пул карточек, баффы питомца-хомяка и сезонных боссов.",
-          "Спроектировал мета-цикл восстановления деревни для долгосрочного удержания игроков."
+          "Объединил темп автобоя с активным парированием и карточными синергиями.",
+          "Спроектировал мета-цикл восстановления деревни и сезонных боссов для удержания.",
+          "Довел проект до релиза в Google Play и отдельного браузерного демо."
         ]
       },
-      images: [
-        "assets/games/kh2_en_02.webp",
-        "assets/games/kh2_en_01.webp",
-        "assets/games/kh2_en_03.webp"
-      ],
+      images: ["assets/games/kh2_en_02.webp", "assets/games/kh2_en_01.webp", "assets/games/kh2_en_03.webp"],
       links: [
-        { label: { en: "Open on Google Play", ru: "Открыть в Google Play" }, url: "https://play.google.com/store/apps/details?id=com.knighthamster.game", primary: true },
+        { label: { en: "Open Google Play", ru: "Открыть в Google Play" }, url: "https://play.google.com/store/apps/details?id=com.knighthamster.game", primary: true },
         { label: { en: "Play Web Demo", ru: "Играть в веб-демо" }, url: "https://www.qaymaqgames.com/knight-hamster/play", primary: false }
       ]
     },
     oz: {
-      tag: "GOOGLE PLAY + DEMO // SQUAD SURVIVAL",
+      tag: "GOOGLE PLAY + WEB DEMO // SURVIVAL",
       title: "Outpost Zero",
       genre: { en: "Tactical Squad Survival", ru: "Тактический сурвайвал отряда" },
       loop: {
-        en: "Deploy & merge squad on 5x7 grid -> Survive wave -> Draft tactical buff -> Advance campaign nodes & optimize formation.",
-        ru: "Расстановка и мердж отряда на сетке 5x7 -> Защита аванпоста от волны -> Драфт тактического баффа -> Продвижение по карте кампании."
+        en: "Deploy & merge squad on 5x7 grid -> Hold wave -> Draft tactical buff -> Advance campaign map.",
+        ru: "Расстановка и мердж на сетке 5x7 -> Оборона волны -> Выбор баффа -> Продвижение по карте кампании."
       },
       bullets: {
         en: [
-          "Designed 5x7 grid merge economy and hero placement trade-offs.",
-          "Tuned wave difficulty curves, roguelite buff drafts, and campaign progression.",
-          "Validated core loop via playable browser demo prior to full Google Play launch."
+          "Designed 5x7 unit merge economy and positional squad trade-offs.",
+          "Validated core gameplay and wave escalation via browser Vertical Slice prior to Google Play release.",
+          "Managed full documentation, multi-aspect UI checks, and store submission."
         ],
         ru: [
           "Спроектировал экономику слияния героев на сетке 5x7 и позиционную тактику.",
-          "Настроил кривую сложности волн, драфт боевых усилений и карту кампании.",
-          "Проверил кор-луп на играбельном веб-демо перед релизом в Google Play."
+          "Проверил кор-геймплей на браузерном вертикальном срезе до запуска в Google Play.",
+          "Вел документацию, проверку UI на разных экранах и подготовку релиза в сторе."
         ]
       },
-      images: [
-        "assets/games/oz_01.png",
-        "assets/games/oz_02.png",
-        "assets/games/oz_03.png"
-      ],
+      images: ["assets/games/oz_01.png", "assets/games/oz_02.png", "assets/games/oz_03.png"],
       links: [
-        { label: { en: "Open on Google Play", ru: "Открыть в Google Play" }, url: "https://play.google.com/store/apps/details?id=com.qaymaqgames.outpostzero", primary: true },
+        { label: { en: "Open Google Play", ru: "Открыть в Google Play" }, url: "https://play.google.com/store/apps/details?id=com.qaymaqgames.outpostzero", primary: true },
         { label: { en: "Play Web Demo", ru: "Играть в веб-демо" }, url: "https://www.qaymaqgames.com/outpost-zero/play", primary: false }
       ]
     }
   };
 
-  let currentLang = localStorage.getItem("rp_lang") || "en";
-  if (!i18n[currentLang]) currentLang = "en";
+  let lang = localStorage.getItem("rp_lang") || "en";
+  if (!i18n[lang]) lang = "en";
+  let activeSeg = "gd";
+  let activePillar = 0;
 
-  function applyLang(lang) {
-    currentLang = lang;
-    localStorage.setItem("rp_lang", lang);
-    document.documentElement.lang = lang;
+  function renderDonut(seg) {
+    activeSeg = seg;
+    const d = donutData[seg];
+    document.getElementById("donutVal").textContent = d.val;
+    document.getElementById("donutCap").textContent = d.cap[lang];
+    document.querySelectorAll(".donut-seg").forEach((s) => s.classList.toggle("is-active", s.dataset.seg === seg));
+    document.querySelectorAll(".leg-item").forEach((b) => b.classList.toggle("is-active", b.dataset.seg === seg));
+  }
 
-    document.querySelectorAll(".lang-btn").forEach((btn) => {
-      btn.classList.toggle("is-active", btn.dataset.lang === lang);
-    });
+  function renderDial(idx) {
+    activePillar = idx;
+    const p = pillarsData[idx];
+    document.getElementById("knobNum").textContent = p.num;
+    document.getElementById("knobIndicator").style.transform = `rotate(${p.deg}deg)`;
+    document.getElementById("dialStep").textContent = p.step[lang];
+    document.getElementById("dialTitle").textContent = p.title[lang];
+    document.getElementById("dialDesc").textContent = p.desc[lang];
+    document.querySelectorAll(".d-pill").forEach((b) => b.classList.toggle("is-active", Number(b.dataset.idx) === idx));
+  }
 
+  function applyLang(l) {
+    lang = l;
+    localStorage.setItem("rp_lang", l);
+    document.documentElement.lang = l;
+    document.querySelectorAll(".sw-btn").forEach((b) => b.classList.toggle("is-active", b.dataset.lang === l));
     document.querySelectorAll("[data-i18n]").forEach((el) => {
-      const key = el.dataset.i18n;
-      const val = i18n[lang][key];
+      const val = i18n[l][el.dataset.i18n];
       if (val) el.textContent = val;
     });
+    renderDonut(activeSeg);
+    renderDial(activePillar);
   }
 
-  document.querySelectorAll(".lang-btn").forEach((btn) => {
-    btn.addEventListener("click", () => applyLang(btn.dataset.lang));
+  document.querySelectorAll(".sw-btn").forEach((b) => b.addEventListener("click", () => applyLang(b.dataset.lang)));
+  document.querySelectorAll(".donut-seg, .leg-item").forEach((el) => {
+    el.addEventListener("click", () => renderDonut(el.dataset.seg));
+    el.addEventListener("mouseenter", () => renderDonut(el.dataset.seg));
   });
-  applyLang(currentLang);
+  document.getElementById("rotaryKnob").addEventListener("click", () => {
+    renderDial((activePillar + 1) % pillarsData.length);
+  });
+  document.querySelectorAll(".d-pill").forEach((b) => {
+    b.addEventListener("click", () => renderDial(Number(b.dataset.idx)));
+  });
+  applyLang(lang);
 
-  // Toast feedback
-  const toastEl = document.getElementById("toast");
-  let toastTimer = null;
-  function showToast(msg) {
-    toastEl.textContent = msg;
-    toastEl.classList.add("is-visible");
-    clearTimeout(toastTimer);
-    toastTimer = setTimeout(() => toastEl.classList.remove("is-visible"), 2200);
-  }
-
+  // Toast
+  const toast = document.getElementById("toast");
+  let tt;
   document.querySelectorAll("[data-copy]").forEach((btn) => {
     btn.addEventListener("click", async () => {
-      const text = btn.dataset.copy;
-      try {
-        await navigator.clipboard.writeText(text);
-        showToast(currentLang === "ru" ? `Скопировано: ${text}` : `Copied: ${text}`);
-      } catch {
-        showToast(text);
-      }
+      const txt = btn.dataset.copy;
+      try { await navigator.clipboard.writeText(txt); } catch {}
+      toast.textContent = lang === "ru" ? `Скопировано: ${txt}` : `Copied: ${txt}`;
+      toast.classList.add("is-visible");
+      clearTimeout(tt);
+      tt = setTimeout(() => toast.classList.remove("is-visible"), 2200);
     });
   });
 
-  // 3D Tilt & Spotlight on game cards
-  const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-  if (!reduceMotion) {
-    document.querySelectorAll(".tilt-card").forEach((card) => {
-      card.addEventListener("mousemove", (e) => {
-        const rect = card.getBoundingClientRect();
-        const x = e.clientX - rect.left;
-        const y = e.clientY - rect.top;
-        const rx = ((y / rect.height) - 0.5) * -7;
-        const ry = ((x / rect.width) - 0.5) * 7;
-        card.style.setProperty("--mx", `${x}px`);
-        card.style.setProperty("--my", `${y}px`);
-        card.style.transform = `perspective(900px) rotateX(${rx}deg) rotateY(${ry}deg) translateY(-4px)`;
-      });
-      card.addEventListener("mouseleave", () => {
-        card.style.transform = "";
-      });
-    });
-  }
-
-  // Intersection reveal + stat counter
-  const observer = new IntersectionObserver(
-    (entries) => {
-      entries.forEach((entry) => {
-        if (!entry.isIntersecting) return;
-        entry.target.classList.add("is-in");
-        entry.target.querySelectorAll("[data-count]").forEach(animateCount);
-        observer.unobserve(entry.target);
-      });
-    },
-    { threshold: 0.14 }
-  );
-
-  document.querySelectorAll(".reveal").forEach((el) => observer.observe(el));
-
-  function animateCount(el) {
-    if (el.dataset.animated) return;
-    el.dataset.animated = "1";
-    const target = Number(el.dataset.count);
-    const prefix = el.dataset.prefix || "";
-    const suffix = el.dataset.suffix || "";
-    if (reduceMotion) {
-      el.textContent = `${prefix}${target}${suffix}`;
-      return;
-    }
-    const start = performance.now();
-    const duration = 700;
-    function step(now) {
-      const p = Math.min((now - start) / duration, 1);
-      const eased = 1 - Math.pow(1 - p, 3);
-      const val = Math.round(target * eased);
-      el.textContent = `${prefix}${val}${suffix}`;
-      if (p < 1) requestAnimationFrame(step);
-    }
-    requestAnimationFrame(step);
-  }
-
-  // Game Inspector Modal
+  // Modal
   const modal = document.getElementById("gameModal");
   const modalMainImg = document.getElementById("modalMainImg");
   const modalThumbs = document.getElementById("modalThumbs");
-  const modalTag = document.getElementById("modalTag");
-  const modalTitle = document.getElementById("modalTitle");
-  const modalGenre = document.getElementById("modalGenre");
-  const modalLoop = document.getElementById("modalLoop");
-  const modalBullets = document.getElementById("modalBullets");
-  const modalLinks = document.getElementById("modalLinks");
 
-  function openModal(gameKey) {
-    const data = gamesData[gameKey];
-    if (!data) return;
-
-    modalTag.textContent = data.tag;
-    modalTitle.textContent = data.title;
-    modalGenre.textContent = data.genre[currentLang];
-    modalLoop.textContent = data.loop[currentLang];
-
-    modalBullets.innerHTML = "";
-    data.bullets[currentLang].forEach((b) => {
-      const li = document.createElement("li");
-      li.textContent = b;
-      modalBullets.appendChild(li);
-    });
-
-    modalLinks.innerHTML = "";
-    data.links.forEach((lnk) => {
+  function openModal(key) {
+    const d = games[key];
+    if (!d) return;
+    document.getElementById("modalTag").textContent = d.tag;
+    document.getElementById("modalTitle").textContent = d.title;
+    document.getElementById("modalGenre").textContent = d.genre[lang];
+    document.getElementById("modalLoop").textContent = d.loop[lang];
+    const ul = document.getElementById("modalBullets");
+    ul.innerHTML = "";
+    d.bullets[lang].forEach((b) => { const li = document.createElement("li"); li.textContent = b; ul.appendChild(li); });
+    const links = document.getElementById("modalLinks");
+    links.innerHTML = "";
+    d.links.forEach((l) => {
       const a = document.createElement("a");
-      a.href = lnk.url;
-      a.target = "_blank";
-      a.rel = "noopener noreferrer";
-      a.className = `btn btn-sm ${lnk.primary ? "btn-primary" : "btn-ghost"}`;
-      a.textContent = lnk.label[currentLang];
-      modalLinks.appendChild(a);
+      a.href = l.url; a.target = "_blank"; a.rel = "noopener noreferrer";
+      a.className = l.primary ? "clay-btn clay-btn-coral btn-sm" : "clay-btn clay-btn-ivory btn-sm";
+      a.textContent = l.label[lang];
+      links.appendChild(a);
     });
-
     modalThumbs.innerHTML = "";
-    data.images.forEach((src, idx) => {
-      const btn = document.createElement("button");
-      btn.type = "button";
-      btn.className = `modal-thumb ${idx === 0 ? "is-active" : ""}`;
+    d.images.forEach((src, i) => {
+      const b = document.createElement("button");
+      b.type = "button";
+      b.className = `m-thumb ${i === 0 ? "is-active" : ""}`;
       const img = document.createElement("img");
-      img.src = src;
-      img.alt = `${data.title} screenshot ${idx + 1}`;
-      btn.appendChild(img);
-      btn.addEventListener("click", () => {
+      img.src = src; img.alt = d.title;
+      b.appendChild(img);
+      b.addEventListener("click", () => {
         modalMainImg.src = src;
-        modalThumbs.querySelectorAll(".modal-thumb").forEach((t) => t.classList.remove("is-active"));
-        btn.classList.add("is-active");
+        modalThumbs.querySelectorAll(".m-thumb").forEach((t) => t.classList.remove("is-active"));
+        b.classList.add("is-active");
       });
-      modalThumbs.appendChild(btn);
+      modalThumbs.appendChild(b);
     });
-    modalMainImg.src = data.images[0];
-
+    modalMainImg.src = d.images[0];
     modal.hidden = false;
     modal.setAttribute("aria-hidden", "false");
     document.body.style.overflow = "hidden";
@@ -399,8 +408,15 @@
     document.body.style.overflow = "";
   }
 
-  document.querySelectorAll(".game-card").forEach((card) => {
-    card.addEventListener("click", () => openModal(card.dataset.game));
+  document.querySelectorAll(".open-modal").forEach((btn) => btn.addEventListener("click", (e) => {
+    e.stopPropagation();
+    openModal(btn.dataset.game);
+  }));
+  document.querySelectorAll(".game-tile").forEach((card) => {
+    card.addEventListener("click", (e) => {
+      if (e.target.closest("a, button")) return;
+      openModal(card.dataset.game);
+    });
     card.addEventListener("keydown", (e) => {
       if (e.key === "Enter" || e.key === " ") {
         e.preventDefault();
@@ -408,83 +424,7 @@
       }
     });
   });
-
-  document.querySelectorAll(".open-inspector").forEach((btn) => {
-    btn.addEventListener("click", (e) => {
-      e.stopPropagation();
-      openModal(btn.dataset.game);
-    });
-  });
-
   document.getElementById("modalClose").addEventListener("click", closeModal);
-  modal.addEventListener("click", (e) => {
-    if (e.target === modal) closeModal();
-  });
-  document.addEventListener("keydown", (e) => {
-    if (e.key === "Escape" && !modal.hidden) closeModal();
-  });
-
-  // Subtle tactical grid & particle canvas
-  const canvas = document.getElementById("bg-canvas");
-  const ctx = canvas.getContext("2d");
-  if (ctx && !reduceMotion) {
-    let width = 0;
-    let height = 0;
-    const nodes = [];
-    const count = 34;
-
-    function resize() {
-      width = canvas.width = window.innerWidth;
-      height = canvas.height = window.innerHeight;
-    }
-    window.addEventListener("resize", resize);
-    resize();
-
-    for (let i = 0; i < count; i++) {
-      nodes.push({
-        x: Math.random() * width,
-        y: Math.random() * height,
-        vx: (Math.random() - 0.5) * 0.28,
-        vy: (Math.random() - 0.5) * 0.28,
-        r: Math.random() * 1.6 + 0.8
-      });
-    }
-
-    function draw() {
-      if (document.hidden) {
-        requestAnimationFrame(draw);
-        return;
-      }
-      ctx.clearRect(0, 0, width, height);
-      for (let i = 0; i < nodes.length; i++) {
-        const a = nodes[i];
-        a.x += a.vx;
-        a.y += a.vy;
-        if (a.x < 0 || a.x > width) a.vx *= -1;
-        if (a.y < 0 || a.y > height) a.vy *= -1;
-
-        ctx.fillStyle = "rgba(34, 211, 238, 0.45)";
-        ctx.beginPath();
-        ctx.arc(a.x, a.y, a.r, 0, Math.PI * 2);
-        ctx.fill();
-
-        for (let j = i + 1; j < nodes.length; j++) {
-          const b = nodes[j];
-          const dx = a.x - b.x;
-          const dy = a.y - b.y;
-          const dist = Math.hypot(dx, dy);
-          if (dist < 135) {
-            ctx.strokeStyle = `rgba(34, 211, 238, ${(1 - dist / 135) * 0.14})`;
-            ctx.lineWidth = 1;
-            ctx.beginPath();
-            ctx.moveTo(a.x, a.y);
-            ctx.lineTo(b.x, b.y);
-            ctx.stroke();
-          }
-        }
-      }
-      requestAnimationFrame(draw);
-    }
-    requestAnimationFrame(draw);
-  }
+  modal.addEventListener("click", (e) => { if (e.target === modal) closeModal(); });
+  document.addEventListener("keydown", (e) => { if (e.key === "Escape" && !modal.hidden) closeModal(); });
 })();
