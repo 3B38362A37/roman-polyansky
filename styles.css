@@ -1,18 +1,18 @@
 :root {
-  --bg-frame: #1c2129;
-  --ivory: #f4f0e8;
-  --ivory-deep: #e8e2d6;
-  --steel: #708492;
-  --steel-dark: #5b6f7d;
+  --bg-frame: #161a22;
+  --ivory: #f6f2ea;
+  --ivory-deep: #e2dcd0;
+  --steel: #6e8392;
+  --steel-dark: #546877;
   --apricot: #f4a862;
   --coral: #eb7c5c;
   --coral-hover: #e16947;
   --mint: #8bd1bf;
   --ink: #1c222b;
-  --ink-soft: #4c5664;
-  --shadow-card: 0 14px 28px rgba(10, 14, 20, 0.34), inset 0 2px 3px rgba(255, 255, 255, 0.72), inset 0 -3px 6px rgba(0, 0, 0, 0.08);
-  --shadow-steel: 0 14px 28px rgba(10, 14, 20, 0.36), inset 0 2px 3px rgba(255, 255, 255, 0.32), inset 0 -4px 8px rgba(0, 0, 0, 0.16);
-  --shadow-btn: 0 6px 14px rgba(17, 22, 29, 0.22), inset 0 2px 2px rgba(255, 255, 255, 0.45), inset 0 -2px 4px rgba(0, 0, 0, 0.14);
+  --ink-soft: #4a5462;
+  --shadow-card: 0 18px 34px rgba(8, 11, 16, 0.44), inset 0 2px 4px rgba(255, 255, 255, 0.88), inset 0 -4px 8px rgba(0, 0, 0, 0.09);
+  --shadow-steel: 0 18px 34px rgba(8, 11, 16, 0.46), inset 0 2px 4px rgba(255, 255, 255, 0.36), inset 0 -5px 10px rgba(0, 0, 0, 0.2);
+  --shadow-btn: 4px 8px 16px rgba(20, 25, 34, 0.3), 0 3px 0 rgba(18, 23, 32, 0.2), inset 0 2px 3px rgba(255, 255, 255, 0.65), inset 0 -3px 5px rgba(0, 0, 0, 0.16);
   --font-main: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
   --font-mono: 'JetBrains Mono', monospace;
   --radius: 22px;
@@ -152,7 +152,7 @@ body {
 .sw-btn.is-active {
   background: #ffffff;
   color: var(--ink);
-  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.14);
+  box-shadow: 2px 4px 8px rgba(20, 25, 34, 0.22), inset 0 1px 1px #ffffff;
 }
 
 /* Tactile Buttons & Tags */
@@ -170,14 +170,14 @@ body {
   border: none;
   cursor: pointer;
   box-shadow: var(--shadow-btn);
-  transition: transform 0.15s ease, box-shadow 0.15s ease;
+  transition: transform 0.13s ease, box-shadow 0.13s ease;
 }
-.clay-btn:hover { transform: translateY(-2px); }
-.clay-btn:active { transform: translateY(1px); box-shadow: inset 0 3px 6px rgba(0,0,0,0.2); }
+.clay-btn:hover { transform: translateY(-2px); box-shadow: 6px 11px 20px rgba(20, 25, 34, 0.36), 0 4px 0 rgba(18, 23, 32, 0.22), inset 0 2px 3px rgba(255, 255, 255, 0.72); }
+.clay-btn:active { transform: translateY(2px); box-shadow: inset 0 3px 7px rgba(0,0,0,0.28); }
 
-.clay-btn-coral { background: linear-gradient(155deg, #f0896b, var(--coral)); color: #ffffff; }
-.clay-btn-slate { background: linear-gradient(155deg, #7e92a0, var(--steel)); color: #ffffff; }
-.clay-btn-ivory { background: linear-gradient(155deg, #ffffff, #ece7dc); color: var(--ink); }
+.clay-btn-coral { background: linear-gradient(160deg, #f39175, #e26a48); color: #ffffff; box-shadow: 4px 8px 16px rgba(170, 62, 34, 0.38), 0 3px 0 #b84b2c, inset 0 2px 3px rgba(255,255,255,0.45); }
+.clay-btn-slate { background: linear-gradient(160deg, #8398a7, #5b707f); color: #ffffff; box-shadow: 4px 8px 16px rgba(32, 44, 54, 0.36), 0 3px 0 #425360, inset 0 2px 3px rgba(255,255,255,0.35); }
+.clay-btn-ivory { background: linear-gradient(160deg, #ffffff, #e8e2d5); color: var(--ink); box-shadow: 4px 8px 16px rgba(20, 25, 34, 0.26), 0 3px 0 #cfc7b7, inset 0 2px 3px #ffffff; }
 .btn-sm { padding: 8px 14px; font-size: 12.5px; }
 
 .tactile-tag {
@@ -187,7 +187,7 @@ body {
   font-weight: 600;
   padding: 4px 10px;
   border-radius: 999px;
-  box-shadow: inset 0 1px 1px rgba(255,255,255,0.6), 0 2px 5px rgba(0,0,0,0.08);
+  box-shadow: 2px 4px 8px rgba(20, 25, 34, 0.16), inset 0 1px 2px rgba(255,255,255,0.75);
 }
 .tag-mint { background: #d4efe7; color: #195e4d; }
 .tag-amber { background: #fbe1c4; color: #7c420c; }
@@ -313,7 +313,7 @@ body {
   display: flex;
   align-items: center;
   gap: 9px;
-  background: var(--ivory-deep);
+  background: linear-gradient(160deg, #faf7f1, #e8e2d6);
   border: none;
   border-radius: 12px;
   padding: 8px 11px;
@@ -323,13 +323,15 @@ body {
   color: var(--ink);
   cursor: pointer;
   text-align: left;
-  transition: transform 0.15s, background 0.15s;
+  box-shadow: 3px 5px 10px rgba(20, 25, 34, 0.18), 0 2px 0 #cfc8b9, inset 0 1px 2px #ffffff;
+  transition: transform 0.14s, box-shadow 0.14s, background 0.14s;
 }
 .leg-item.is-active, .leg-item:hover {
   background: #ffffff;
-  transform: translateX(3px);
-  box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+  transform: translateY(-1px);
+  box-shadow: 4px 7px 14px rgba(20, 25, 34, 0.24), 0 2px 0 #c5bdb0, inset 0 1px 2px #ffffff;
 }
+.leg-item:active { transform: translateY(1px); box-shadow: inset 0 2px 5px rgba(0,0,0,0.18); }
 
 .leg-dot { width: 11px; height: 11px; border-radius: 50%; flex-shrink: 0; }
 .dot-coral { background: var(--coral); }
@@ -363,12 +365,13 @@ body {
   width: 84px;
   height: 84px;
   border-radius: 50%;
-  background: linear-gradient(155deg, #ffffff, #e6e0d5);
-  box-shadow: 0 10px 20px rgba(15, 20, 28, 0.36), inset 0 2px 3px #ffffff;
+  background: linear-gradient(155deg, #ffffff, #e2dbd0);
+  box-shadow: 6px 12px 24px rgba(12, 16, 24, 0.48), 0 3px 0 #bdb5a6, inset 0 2px 4px #ffffff;
   display: grid;
   place-items: center;
   transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1);
 }
+.rotary-knob:active .knob-cap { transform: scale(0.96); }
 
 .knob-indicator {
   position: absolute;
@@ -398,7 +401,7 @@ body {
 .dial-pills { display: flex; flex-wrap: wrap; gap: 6px; }
 .d-pill {
   border: none;
-  background: rgba(255, 255, 255, 0.16);
+  background: rgba(255, 255, 255, 0.22);
   color: #ffffff;
   font-family: var(--font-mono);
   font-size: 11px;
@@ -406,9 +409,14 @@ body {
   padding: 5px 10px;
   border-radius: 999px;
   cursor: pointer;
-  transition: background 0.18s, color 0.18s;
+  box-shadow: 2px 4px 8px rgba(12, 16, 24, 0.22), inset 0 1px 1px rgba(255,255,255,0.3);
+  transition: transform 0.14s, background 0.18s, color 0.18s, box-shadow 0.14s;
 }
-.d-pill.is-active, .d-pill:hover { background: #ffffff; color: var(--ink); }
+.d-pill.is-active, .d-pill:hover {
+  background: #ffffff; color: var(--ink); transform: translateY(-1px);
+  box-shadow: 3px 6px 12px rgba(12, 16, 24, 0.3), 0 2px 0 #c9c1b2;
+}
+.d-pill:active { transform: translateY(1px); box-shadow: inset 0 2px 4px rgba(0,0,0,0.25); }
 
 /* 3D Vertical Bars */
 .bars-grid {
